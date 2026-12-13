@@ -35,7 +35,9 @@ Trang của bộ: https://github.com/nxtr1609/skill-lam-video. Bấm **Code → 
 git clone https://github.com/nxtr1609/skill-lam-video.git
 ```
 
-Repo đang để **riêng tư**: phải đăng nhập GitHub bằng tài khoản của tác giả mới thấy và tải được. AI không có quyền đăng nhập đó thì không tự tải bằng đường link được; khi ấy hãy tải ZIP về rồi đưa cho AI.
+Repo để **công khai**: ai có link cũng xem và tải được, không cần đăng nhập. AI nào đọc được trang web hoặc chạy được lệnh `git` thì chỉ cần đưa link trên và bảo nó đọc `AGENTS.md` trước.
+
+AI chỉ mở được từng file qua đường link thì dùng địa chỉ file thô, bắt đầu bằng `https://raw.githubusercontent.com/nxtr1609/skill-lam-video/main/`, ví dụ https://raw.githubusercontent.com/nxtr1609/skill-lam-video/main/AGENTS.md.
 
 ## Dùng với Claude Code
 
