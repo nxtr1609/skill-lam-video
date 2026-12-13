@@ -1,0 +1,13 @@
+# 10-Second English Video Script
+
+Use **<<<image_1>>>** as the white high-mobility mecha, **<<<image_2>>>** as the black pursuit mecha, and **<<<image_3>>>** plus **<<<image_4>>>** as the same chaotic outer-space battlefield filled with giant warships, orbital wreckage, drifting debris, tracer fire, scattered explosions, and a massive planet in the background. The total duration must be **exactly 10 seconds**.
+
+**0.0–2.0s** — Wide cinematic chase shot. **<<<image_1>>>** flies prone at extreme speed through the chaotic space battlefield, weaving past wreckage and capital ships. **<<<image_2>>>** is close behind, aggressively pursuing.
+
+**2.0–4.0s** — Slight low rear angle behind **<<<image_2>>>**. Its machine gun dominates the foreground as it continuously fires at **<<<image_1>>>**. Dense streams of rounds tear through space, forcing **<<<image_1>>>** to stay low and fast.
+
+**4.0–6.0s** — Side tracking shot. Both mecha blast through a sharp curved turn formed by ruined orbital structure wreckage. **<<<image_1>>>** cuts the corner tightly while **<<<image_2>>>** keeps firing through the turn, sparks and fragments erupting from the structure.
+
+**6.0–8.0s** — Dynamic rotating close-medium shot on **<<<image_1>>>**. The white mecha instantly flips from a prone forward-flight posture into a supine backward-facing posture while still moving at full speed, raises its rifle, aims, and fires one precise shot straight back.
+
+**8.0–10.0s** — Impact shot, then escape. The shot punches through the chest of **<<<image_2>>>**, leaving a large hole with a red-hot glowing rim, melted metal, and heat-distorted edges. **<<<image_2>>>** jerks from the hit. **<<<image_1>>>** immediately rotates back into a prone flight posture and accelerates away at high speed. Keep the action sharp, readable, and cinematic, with clear silhouettes and no heavy motion blur.

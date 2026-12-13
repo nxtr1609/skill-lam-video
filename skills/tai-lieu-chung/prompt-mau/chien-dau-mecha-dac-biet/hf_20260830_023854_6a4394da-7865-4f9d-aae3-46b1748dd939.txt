@@ -1,0 +1,241 @@
+10-SECOND MECHA DUEL — CHAINSAW FOCUS
+Asset Bindings
+<<<image_1>>>: Heavy white assault mecha. Strictly preserve its dirty white armor, cyan visor, thick mechanical proportions, backpack power system, exposed power cable and exact construction. Primary weapon: massive two-handed powered chainsaw. The chainsaw is a real continuously driven mechanical weapon: visible moving chain, individual energized cyan teeth, drive sprockets, motor vibration and mechanical rotation.
+<<<image_2>>>: White/gray melee mecha. Strictly preserve its armor, cyan sensor, orange accents and athletic construction. Primary weapon: long-handled cyan plasma battle axe.
+<<<image_3>>>: Devastated futuristic military city: destroyed runways, collapsed buildings, wrecked vehicles, craters, smoke, fires and shattered skyline.
+
+Total duration: exactly 10.0 seconds.
+
+0.0–1.5s — CHAINSAW IGNITION
+
+Extreme close-up directly beside <<<image_1>>>’s chainsaw mechanism.
+
+The weapon is initially stationary.
+
+<<<image_1>>> violently squeezes the activation control.
+
+CLACK — MOTOR ENGAGES.
+
+The internal drive sprocket jerks forward.
+
+Individual metal teeth begin moving around the guide rail—
+
+slowly at first—
+
+then rapidly accelerate.
+
+CHAK—CHAK—CHAK—CHAK—
+
+Camera tracks along the weapon as the chain reaches terrifying speed.
+
+Cyan electrical energy ignites sequentially across the moving teeth.
+
+The individual teeth blur into a continuous cyan cutting streak, while the entire weapon vibrates under the motor torque.
+
+The motor pitch climbs into a deafening mechanical scream.
+
+WHIP CUT.
+
+Both robots explode into a sprint toward each other.
+
+1.5–3.0s — FIRST COLLISION
+
+Extreme-low tracking camera races backward between them.
+
+<<<image_1>>> charges with the chainsaw already running at maximum RPM.
+
+<<<image_2>>> swings the plasma axe horizontally toward its head.
+
+MICRO SLOW MOTION
+
+Extreme close-up on <<<image_1>>>’s head and upper torso.
+
+The cyan plasma edge enters frame only centimeters from its visor.
+
+<<<image_1>>> violently ducks underneath it.
+
+For roughly half a second, speed ramps into slow motion:
+
+the plasma blade passes just above the helmet—
+
+reflected cyan light races across the scratched armor—
+
+tiny debris floats past—
+
+while the spinning chainsaw remains audibly screaming.
+
+SNAP BACK TO FULL SPEED.
+
+<<<image_1>>> surges upward from the dodge and drives the chainsaw toward <<<image_2>>>’s torso.
+
+<<<image_2>>> catches it with the reinforced axe shaft.
+
+3.0–4.6s — LET THE CHAINSAW BITE
+
+Extreme close-up of the weapon contact.
+
+Do not cut away.
+
+The chainsaw teeth physically bite into the metal axe shaft.
+
+The chain remains visibly moving around the entire weapon.
+
+Individual teeth strike—
+
+BITE → TEAR → EXIT → CYCLE BACK.
+
+A continuous stream of incandescent metal fragments sprays from the contact point.
+
+The motor strains under resistance.
+
+Its RPM briefly drops—
+
+RRRRRRAAAAAA—
+
+<<<image_1>>> pushes harder with its entire body.
+
+Power surges through the cable.
+
+The motor violently accelerates again.
+
+RRRRAAAAAAAAAAAAAA!
+
+The teeth begin carving a visible groove into the axe shaft.
+
+<<<image_2>>> kicks <<<image_1>>> in the chest and violently separates the weapons.
+
+4.6–6.2s — AXE MISS / CHAINSAW COUNTER
+
+<<<image_2>>> immediately spins into a massive diagonal axe strike.
+
+SECOND MICRO SLOW MOTION
+
+Extreme close side profile of <<<image_1>>>.
+
+The plasma axe descends directly toward its face.
+
+At the final possible instant, <<<image_1>>> leans and twists its entire upper body sideways.
+
+Slow motion.
+
+The cyan plasma edge passes centimeters across the visor and chest armor.
+
+Camera follows the plasma edge across frame.
+
+Then focus shifts behind it—
+
+onto the spinning chainsaw already coming upward.
+
+INSTANT RETURN TO FULL SPEED.
+
+<<<image_1>>> counter-swings.
+
+The chainsaw slams into <<<image_2>>>’s shoulder armor.
+
+6.2–7.7s — CHAINSAW TEARS ARMOR
+
+Hard cut directly onto the chainsaw teeth.
+
+The chain does not behave like a normal blade.
+
+It grabs the armor surface and violently drags itself across it.
+
+Rapidly moving cyan teeth tear plate after plate away—
+
+armor fragments explode toward camera—
+
+exposed internal metal showers sparks—
+
+the motor screams under extreme load.
+
+<<<image_2>>> desperately shoves the chainsaw aside with the axe shaft.
+
+The weapon finally tears free with a violent shower of molten fragments.
+
+<<<image_1>>> immediately revs it again.
+
+Extreme close-up: drive sprocket spinning at maximum RPM.
+
+No pause.
+
+7.7–8.8s — LAST-SECOND DODGE
+
+<<<image_2>>> commits to a desperate full-body horizontal axe swing aimed directly at <<<image_1>>>’s neck.
+
+EXTREME CLOSE-UP — <<<image_1>>>’S FACE.
+
+STRONG SPEED RAMP INTO SLOW MOTION
+
+The plasma blade races toward the cyan visor.
+
+<<<image_1>>> suddenly drops its head and shoulders.
+
+The axe passes almost touching the top of its helmet.
+
+Slow-motion camera follows the glowing blade over its head while sparks and dust hang in the air.
+
+Underneath the passing axe—
+
+<<<image_1>>>’s chainsaw is already rotating into position.
+
+The motor pitch rises.
+
+The cyan teeth accelerate.
+
+SNAP TO FULL SPEED.
+
+8.8–10.0s — CHAINSAW FINISHING ATTACK
+
+<<<image_1>>> explodes upward from the crouch.
+
+Both hands drive the chainsaw diagonally into <<<image_2>>>’s chest.
+
+EXTREME CLOSE-UP ON THE CHAINSAW.
+
+The energized teeth slam against chest armor—
+
+catch—
+
+then violently begin chewing inward.
+
+The chain remains continuously visible racing around the weapon.
+
+Armor is ripped away piece by piece.
+
+The motor strains.
+
+<<<image_1>>> pushes forward harder.
+
+RPM SURGES.
+
+The chainsaw digs deeper into the chest as enormous showers of sparks, torn armor and glowing fragments erupt around both machines.
+
+<<<image_2>>>’s body is driven backward by the cutting force.
+
+Its cyan sensor flickers.
+
+Camera rapidly pushes closer until the frame is dominated by:
+
+MOVING CHAIN → CYAN TEETH → TORN ARMOR → SPARKS → VIBRATING MACHINERY.
+
+Cut at exactly 10.0 seconds while the chainsaw is still violently cutting into the enemy.
+
+Chainsaw Priority
+
+The chainsaw must receive far more visual attention than a conventional melee weapon.
+
+Never depict its energized teeth as a static glowing edge.
+
+Whenever visible, the chain must clearly circulate around the guide rail. Close shots should reveal the drive sprocket rotating, individual teeth cycling around the tip, chain vibration, motor torque, RPM changes and teeth physically catching material.
+
+Its sound must also communicate mechanical load:
+
+free rev → high RPM → contact → RPM drops under resistance → motor torque rises → teeth bite → RPM surges after breaking through.
+
+Use several extremely short macro inserts rather than hiding the chainsaw behind sparks.
+
+The dodges should use speed ramping rather than making entire attacks slow: full-speed attack → sudden 0.3–0.5 second slow-motion close-up as the blade narrowly misses the head/body → immediate snap back to brutal real-time speed.
+
+No BGM. No dialogue. No subtitles.
+
+The dominant audio throughout the battle is the continuous mechanical scream of the chainsaw, changing pitch dynamically as it accelerates, bites armor, jams under resistance and tears free.

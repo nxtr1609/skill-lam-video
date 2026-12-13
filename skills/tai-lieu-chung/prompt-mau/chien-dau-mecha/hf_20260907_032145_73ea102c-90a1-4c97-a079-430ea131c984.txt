@@ -1,0 +1,63 @@
+TITLE
+
+MISSILE STRIKE OVER THE INFESTED WARZONE
+
+ASSET BINDINGS
+
+<<<image_1>>> — Strike Aircraft. Use this image as the strict design reference for all three aircraft flying in formation. Preserve the exact heavy sci-fi gunship / assault craft design, the white armored hull, the angular cockpit, the mounted turrets, the side weapon housings, the missile pods, the large rear engines, and the dense military mechanical detail. All three aircraft must remain the same model and visual family throughout the full sequence.
+
+<<<image_2>>> — Invasive Bug Forces. Use this image as the visual identity reference for the alien bug swarm below. Preserve the black-purple-green bio-organic insectoid look, the sharp mantis-like claws, segmented armored bodies, glowing green details, wings where appropriate, and the aggressive swarm behavior. The battlefield should contain many bugs of mixed classes, with the smaller and medium assault forms being the most visible during the strike.
+
+<<<image_3>>> — Battlefield Environment. Use this image as the primary environment reference. Preserve the colossal ruined warzone / destroyed spaceport feel, the vast shattered landing zones, wrecked industrial structures, scattered fires, cratered pavement, smoke columns, and the dark stormy overcast sky. Keep the sense of a massive chaotic battlefield already under invasion.
+
+DURATION
+
+Total duration: exactly 10.0 seconds.
+
+CORE ACTION RULE
+
+Start immediately in motion. At the first frame, the three strike aircraft are already flying fast in a tight combat formation over the ruined battlefield while bug swarms flood the ground below. The central action is a coordinated missile run: formation pass, close cut into the missile system arming and firing, then a wide payoff shot showing a full missile barrage slamming downward and tearing through the infested battlefield.
+
+TIMELINE
+
+0.0–2.0s
+Start with a dynamic rear-three-quarter tracking shot slightly above and behind the three aircraft as they fly fast in formation over the devastated battlefield. The lead aircraft is centered, with the other two staggered slightly left and right behind it. Below them, the battlefield is already alive with bug movement — dense clusters of purple-black insectoid creatures surging between wreckage, broken structures, and cratered landing strips. Smoke rises everywhere. The aircraft skim forward with strong speed and weight, engines blazing, while the camera holds enough stability to keep the formation readable. No calm setup — the attack run is already underway.
+
+2.0–4.0s
+Hard cut to a closer side and under-wing mechanical shot focused on the lead aircraft’s missile system. Show armored missile bay sections or launcher ports opening with clear mechanical movement. Internal launch cells become visible. Targeting logic should feel purposeful and military. The aircraft continues forward at speed while the camera tracks tightly alongside the launcher assembly. Use a rapid push-in toward the missile tubes as the system finishes arming. The surrounding sky streaks by, but keep the launcher details clear and readable.
+
+4.0–6.0s
+The missile salvo begins. From the close launcher view, the first missiles ignite and fire in a rapid ripple sequence — one after another, not all as an unreadable blur. Show bright ignition flashes, brief recoil vibration through the launcher housing, and missiles peeling away cleanly from the aircraft. Hard cut to matching close shots from the other two aircraft also firing, so the viewer understands this is a coordinated three-aircraft barrage. Each missile leaves a hot exhaust trail and immediately angles downward toward the infested ground. Keep the timing aggressive and dense, but readable.
+
+6.0–8.0s
+Hard cut to a much wider exterior shot that reveals the full scale of the attack. All three aircraft streak across the sky above the ruined battlefield while a large wave of missiles pours downward from the formation. The missile trails carve bright lines through the smoky air, then dive into the bug-infested combat zone below. The camera is far enough back to clearly show the aircraft formation, the downward missile spread, and the battlefield geometry. Bugs swarm across roads, landing surfaces, and wreckage fields as the incoming strike closes in.
+
+8.0–10.0s
+The missiles impact in a devastating chain across the battlefield. Show a violent rolling line of explosions ripping through the bug masses, blasting apart clusters of creatures, flipping bodies, shredding armored carapaces, and tearing open the ground. Shockwaves kick up dust, smoke, sparks, and debris. The destruction should feel like the missiles are plowing a path through the infested warzone rather than creating random disconnected blasts. End on a powerful wide aftermath moment: the three aircraft continue their forward pass overhead while below them a huge burning scar cuts across the battlefield, bugs thrown into chaos and the ground still erupting from the strike.
+
+VISUAL STYLE
+
+Cinematic military sci-fi action, fast but readable, heavy mechanical realism, strong sense of speed and scale. Dark storm-cloud lighting with cold gray atmosphere, orange firelight from battlefield damage, and bright missile exhaust contrast. The aircraft must feel armored, heavy, and believable rather than sleek or toy-like. The bug infestation should feel numerous and threatening, but still visually clear during the strike. Use hard cuts between the formation pass, close missile-system detail, and wide payoff barrage. Motion blur should be controlled and readable, used mainly to reinforce speed, not hide the action. Impact-driven camera shake only during launch vibration and missile impacts.
+
+SOUND DESIGN
+
+No BGM.
+No dialogue.
+No subtitles.
+
+Use only combat and environmental sound elements:
+
+deep engine roar from the three aircraft
+rushing air and high-speed flyover ambience
+mechanical weapon-bay opening sounds
+hydraulic locking and launcher arming clicks
+missile ignition bursts
+rapid sequential missile launches
+heavy exhaust roar
+distant battlefield fire and structural collapse
+insectoid swarm screeches and chittering below
+descending missile whine
+massive rolling explosions
+debris blasts and metal fragmentation
+ground shockwave rumbles
+crackling fire and falling wreckage in the aftermath

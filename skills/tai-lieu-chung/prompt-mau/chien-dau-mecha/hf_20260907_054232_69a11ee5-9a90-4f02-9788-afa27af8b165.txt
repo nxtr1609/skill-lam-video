@@ -1,0 +1,64 @@
+TITLE
+LAST STAND AT THE INFESTED GATE
+
+ASSET BINDINGS
+<<<image_1>>> — Main combat mech. Use this as the identity reference for the defending humanoid military mech. Preserve its exact white-and-gray armored design, compact tactical head with cyan visor, rifle design, backpack thruster units, proportions, mechanical joints, and overall silhouette. It is a combat mech over 10 meters tall. Do not redesign it.
+
+<<<image_2>>> — Small bug swarm reference. Use this image as the design family reference for the smaller alien bugs. Preserve the same overall insectoid language: dark black-purple chitin, green bio-organic glow, segmented bodies, sharp legs, mantis-like forelimbs, and aggressive predatory movement. For this scene, the swarm attackers are smaller battlefield bugs approximately over 3 meters tall and about 5 meters long.
+
+<<<image_3>>> — Giant bug / titan reference. Use this image as the identity reference for the giant alien bug that makes the wall-breach entrance. Preserve its colossal scale, heavy armored carapace, massive multi-legged body, organic weight, dark scorched plating, monstrous presence, and terrifying siege-beast silhouette. It is over 20 meters tall and must feel far larger and heavier than the mech.
+
+<<<image_4>>> — Environment reference. Preserve the ruined sci-fi urban battlefield, the devastated defensive zone, wet broken ground, collapsed industrial architecture, infested growth, tangled web-like biomass, smoke, debris, ruined walls, and the oppressive gray storm-lit atmosphere. This is the mech’s defensive strongpoint.
+
+DURATION
+Total duration: exactly 10.0 seconds.
+
+CORE ACTION RULE
+Start immediately in the middle of combat. The mech is already holding the line and firing continuous controlled bursts into a rushing wave of smaller alien bugs. The central action idea is: the mech is successfully suppressing the smaller bugs, but then a much larger hidden threat erupts through the wall behind it from the left-rear side, forcing an abrupt shift from confident suppression fire to ominous realization. The clip ends on a hard suspense beat, not a full fight resolution.
+
+TIMELINE
+
+0.0–1.8s
+Start with immediate action. Medium-wide shot of the white mech planted in a strong defensive stance in the ruined urban chokepoint, feet braced on broken wet ground, torso angled slightly forward, rifle already firing repeated controlled bursts. Recoil pushes through the arms and shoulders with believable mechanical weight. Muzzle flashes strobe rapidly. Small 3-meter-class bugs are already charging across the foreground and midground, and the burst fire tears through them continuously. Their bodies collapse, flip, or get punched backward by impact. The mech should feel like it is actively holding the line, not posing. Smoke, shell flashes, and debris are present but the action remains clear and readable.
+
+1.8–3.0s
+Hard cut to a close, aggressive zoom on the rifle and hands. Tight weapon-detail shot: the mech’s mechanical fingers lock the rifle grip, the support arm stabilizes the barrel, and the rifle hammers out uninterrupted bursts. Show visible muzzle flash, casing ejection if appropriate, barrel vibration, and strong weapon recoil. The mech’s upper body absorbs the force through shoulder joints and torso stabilization. Impact-driven camera shake only.
+
+3.0–4.1s
+Hard cut to the target zone. Show the swarm being shredded: several smaller bugs sprinting and climbing through debris are hit repeatedly and die in succession. Some are thrown sideways, some collapse mid-charge, some tumble over rubble as rounds punch through them. Keep it violent, immediate, and dense. The battlefield around them reacts — dust kicks up, broken concrete chips fly, puddles splash under falling bodies. This beat should communicate that the mech is effectively suppressing the smaller wave.
+
+4.1–5.3s
+Hard cut to a frontal shot facing the mech. Camera is set low and in front, looking directly at the mech as it keeps firing past camera toward the swarm. This shot emphasizes dominance and pressure. The mech’s visor is focused, rifle flashing continuously, arms steady, legs locked with visible weight. The ruined defensive wall behind and to the mech’s left-rear side is visible in the background but not yet the focus.
+
+5.3–6.6s
+Without warning, the wall behind the mech on the left-rear side violently explodes inward and outward at the same time. A massive shockwave blasts dust, smoke, shattered masonry, metal fragments, and chunks of wall into the air. The sudden destruction visibly shakes the entire scene. The mech has not fully turned yet — it is still facing forward at the start of the breach. Then the giant titan bug begins to burst through the wall, driving through it with unstoppable mass. Show the first violent reveal of its colossal head and front body forcing its way through rubble.
+
+6.6–8.2s
+Hard cut to an over-the-shoulder shot from behind the mech. Push in tightly past the mech’s shoulder, with the mech slightly foreground-blurred, to emphasize the giant bug now dominating the frame. Use a brief dramatic slow-motion beat here only: the giant bug emerges through clouds of dust and flying debris, fragments of broken wall suspended in the air, smoke curling around its armored mass, its huge limbs pushing through the breach. The slow motion should last only a short fraction of this beat, just enough to emphasize scale, impact, and terror, then return to full speed. This moment must feel like the true reveal of the new threat.
+
+8.2–10.0s
+Hard cut to a wider shot. The mech slowly stops firing and turns its upper body, then begins to rotate toward the giant bug with deliberate mechanical heaviness. The rifle lowers slightly as the mech reorients to face the new threat. Dust still rains down from the breach. The giant bug looms in the background, fully established as a siege-class monster far larger than the mech. Hold the tension of the confrontation for a brief moment — the mech now understands the scale of what just appeared. End on a hard cut to black at exactly 10.0 seconds.
+
+VISUAL STYLE
+Cinematic military sci-fi action, dark ruined urban war zone, infested post-apocalyptic atmosphere, heavy environmental destruction, oppressive gray storm lighting, wet ground reflections, smoke and drifting dust, readable muzzle flashes, fast but clear combat staging, strong scale contrast between the defending mech and the giant bug, visible body mechanics, believable weapon recoil, impact-driven motion, no excessive motion blur, no unreadable explosion clutter. The smaller bugs should move aggressively and fast, but remain readable. The giant bug’s entrance must feel seismic, brutal, and much heavier than everything else in the scene. Camera language should use hard cuts, close weapon emphasis, a strong frontal hero-defense angle, and a brief over-shoulder reveal shot with a tightly controlled slow-motion accent.
+
+SOUND DESIGN
+No BGM.
+No dialogue.
+No subtitles.
+
+Use only combat and environmental sound:
+
+sustained rifle bursts
+metallic recoil clacks and servo compensation
+mech joint whine and hydraulic stabilization
+shell impacts into bug bodies
+wet organic hits and collapsing insectoid bodies
+ricochets and debris strikes
+distant battlefield ambience
+sudden massive wall detonation
+concrete rupture and metal tearing
+heavy dust blast and rubble rain
+giant creature impact, deep organic rumble, and crushing breach noise
+falling debris and echoing aftermath
+brief ominous silence/tension just before cut to black

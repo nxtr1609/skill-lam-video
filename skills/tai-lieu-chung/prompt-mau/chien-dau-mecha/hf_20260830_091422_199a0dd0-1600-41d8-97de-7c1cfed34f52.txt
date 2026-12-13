@@ -1,0 +1,202 @@
+# 10-SECOND MECHA COUNTERFIRE — ARM HIT & ESCAPE
+
+## Asset Bindings
+
+* **<<<image_1>>> — White Mecha:** main white combat mecha. Strictly preserve its exact armor, cyan sensor, long rifle, backpack/wing thrusters, proportions, and mechanical details.
+* **<<<image_2>>> — Black Mecha:** dark heavy combat mecha. Strictly preserve its exact black armor, red/orange sensor, massive body, right-arm minigun, proportions, and mechanical structure.
+* **<<<image_3>>> — Opening Reference:** use this image specifically for the opening composition and initial battlefield framing.
+* **<<<image_4>>> — City Reference:** use this as the devastated city where the entire event takes place: ruined towers, broken elevated structures, exposed steel, smoke, debris, scattered fires, and deep vertical drops between damaged buildings.
+
+**Total duration: exactly 10.0 seconds.**
+
+## 0.0–1.2s — OPENING FROM IMAGE 3
+
+Begin with the composition and atmosphere of **<<<image_3>>>**.
+
+Wide cinematic shot establishing the ruined urban battlefield.
+
+The white mecha **<<<image_1>>>** is positioned on the upper level of a shattered building, while the black mecha **<<<image_2>>>** is visible across the ruined structure.
+
+The enormous destroyed city from **<<<image_4>>>** extends far behind them.
+
+Hard cut immediately toward the white mecha.
+
+## 1.2–3.0s — RIFLE ENERGY CHARGE
+
+**Extreme close-up directly on <<<image_1>>>’s rifle.**
+
+Do not focus on the full robot yet.
+
+The weapon begins charging.
+
+A faint blue electrical arc appears near the rear power assembly.
+
+Then energy rapidly races through the rifle:
+
+**rear capacitor → exposed power rails → barrel coils → muzzle.**
+
+Blue-white electricity crawls violently across the weapon body.
+
+Mechanical components vibrate under the rising power load.
+
+The muzzle becomes brighter and brighter.
+
+Camera tracks forward along the rifle toward the barrel.
+
+A deep electrical whine rises sharply.
+
+Then—
+
+**<<<image_1>>> FIRES.**
+
+A concentrated **bright blue energy shot** erupts from the muzzle.
+
+## 3.0–4.8s — BLACK MECHA DODGES / LEFT ARM HIT
+
+Hard cut to **<<<image_2>>>**.
+
+The blue shot screams directly toward its upper body.
+
+<<<image_2>>> reacts instantly.
+
+It violently **drops its upper body toward the right**, trying to slip completely outside the firing line.
+
+### SPEED RAMP INTO SLOW MOTION
+
+Close shot focused on the black mecha’s head, shoulders, and arms.
+
+The blue energy shot passes just beside its torso—
+
+but the dodge is not enough.
+
+The blast **strikes the left arm.**
+
+A brilliant blue-white impact erupts.
+
+The left arm is violently destroyed/severed at the joint.
+
+Armor fragments, sparks, torn cables, and electrical arcs rotate through the air in slow motion.
+
+The black mecha’s torso is twisted sideways by the impact.
+
+Its red/orange sensor remains active.
+
+The destroyed left arm spins away.
+
+## 4.8–6.2s — IMMEDIATE COUNTERATTACK
+
+**SNAP BACK TO FULL SPEED.**
+
+No hesitation.
+
+No pause to react to the lost arm.
+
+<<<image_2>>> immediately plants its feet, rotates its torso back into firing position, and **raises the minigun on its remaining right arm.**
+
+The weapon motor instantly spins up.
+
+**WHIRRRRRRR—**
+
+The barrels accelerate to full speed.
+
+<<<image_2>>> opens fire.
+
+A violent stream of heavy rounds erupts toward the white mecha’s elevated position.
+
+Repeated muzzle flashes hammer the frame.
+
+The entire right shoulder and torso absorb the minigun recoil.
+
+## 6.2–7.5s — BUILDING SHREDDED BY MINIGUN FIRE
+
+Hard cut to <<<image_1>>>.
+
+The white mecha sees the incoming barrage and reacts immediately.
+
+Rounds tear into the concrete around it.
+
+Walls explode.
+
+Steel beams snap.
+
+Chunks of the rooftop blast apart.
+
+Several rounds pass only centimeters from its head and wing armor.
+
+<<<image_1>>> does **not return fire.**
+
+Instead, it instantly commits to escape.
+
+It pushes off the ruined rooftop.
+
+## 7.5–8.8s — JUMP OFF THE BUILDING
+
+Dynamic side shot.
+
+<<<image_1>>> **leaps completely off the high-rise.**
+
+Behind it, the minigun continues firing.
+
+The barrage chases the white machine over the edge.
+
+Concrete fragments follow it into the air.
+
+One burst cuts through the exact position where <<<image_1>>> had been standing less than a fraction of a second earlier.
+
+The white mecha drops rapidly down the side of the ruined skyscraper.
+
+For a brief instant it is in free fall.
+
+## 8.8–10.0s — THRUSTER ESCAPE
+
+Rear pursuit shot falling with <<<image_1>>>.
+
+The city rushes upward around it.
+
+Minigun rounds continue streaking past from above.
+
+At the last possible moment—
+
+**<<<image_1>>>’s wing and backpack thrusters violently ignite.**
+
+A massive blue-white thrust burst kicks the machine sideways and downward.
+
+The white mecha **dives between two shattered building sections**, narrowly escaping the last stream of incoming fire.
+
+Several rounds strike the building edge immediately behind it—
+
+**sparks, concrete, and metal explode outward.**
+
+<<<image_1>>> continues accelerating downward through the ruined city.
+
+Do not stop.
+
+Do not hover.
+
+Do not turn around to fire.
+
+**Final frame:** the white mecha disappears deeper between the ruined towers while minigun fire tears apart the structure behind it.
+
+Cut at exactly **10.0 seconds**.
+
+## Action Priority
+
+The key rhythm must be:
+
+**rifle charge → blue shot → black mecha dodges right → left arm destroyed in slow motion → immediate one-arm minigun counterattack → white mecha jumps from the building → thrusters ignite → escapes downward by centimeters.**
+
+The black mecha must remain dangerous even after losing the left arm.
+
+There must be **no recovery pause** after the arm is destroyed.
+
+The remaining right arm immediately brings up the minigun and fires.
+
+The slow motion is used only for the **near-dodge and left-arm impact**, then the sequence snaps instantly back to full-speed combat.
+
+## Sound Design
+
+**No BGM. No dialogue. No subtitles.**
+
+Rifle capacitor charge, electrical arcs, rising energy whine, powerful blue energy discharge, armor impact, metal rupture, electrical shorting, severed mechanical parts falling, minigun motor spin-up, sustained heavy automatic fire, concrete destruction, rounds passing close to armor, falling wind, and violent thruster ignition.
+
+The transition from slow motion back to full speed should be marked by the sudden aggressive **minigun spin-up and immediate barrage**.

@@ -1,0 +1,238 @@
+# 10-SECOND SIEGE ARTILLERY STRIKE — CITY ANNIHILATION
+
+## Asset Bindings
+
+* **<<<image_1>>>:** Heavy white siege-artillery mecha. Strictly preserve its exact dirty white armor, orange sensor, massive industrial body, thick legs, exposed hydraulic systems, left-side equipment block, and the enormous vertically mounted long-barrel cannon behind its right shoulder. The cannon must remain physically integrated with the mecha and supported by heavy mechanical braces.
+* **<<<image_2>>>:** Environment reference. Outer perimeter of a catastrophically war-damaged futuristic city: enormous ruined runway and industrial complex in the foreground, collapsed hangars, destroyed vehicles, broken roads, scattered fires, smoke columns, and a distant shattered metropolis on the horizon.
+
+**Total duration: exactly 10.0 seconds.**
+
+## 0.0–2.0s — HEAVY ARTILLERY UNIT ADVANCES
+
+Extreme-wide low-angle tracking shot across the devastated outskirts.
+
+**<<<image_1>>> is already walking slowly toward the ruined city.**
+
+Every step is extremely heavy.
+
+Its feet sink into cracked pavement, loose debris jumps from the impact, and the enormous artillery barrel sways slightly above its back from the machine’s momentum.
+
+Hydraulic pistons compress with every step.
+
+The robot abruptly slows.
+
+One final step—
+
+**THOOM.**
+
+It stops.
+
+Without wasting time, the massive unit begins dropping into a firing posture.
+
+## 2.0–3.6s — DEPLOYMENT
+
+Hard cut to a close low side angle.
+
+<<<image_1>>> **drops heavily onto one knee**.
+
+The impact fractures the ground underneath it.
+
+Its free hand slams down onto the pavement for additional support.
+
+Fingers spread wide.
+
+Mechanical joints lock.
+
+The enormous shoulder-mounted cannon pivots forward from its elevated resting angle.
+
+Heavy support arms extend.
+
+Hydraulic braces compress.
+
+The barrel gradually lowers until it points high above the distant city at a precise artillery elevation.
+
+Camera moves close along the weapon as dozens of small mechanisms lock into place:
+
+**CLAMP → PISTON → BREECH LOCK → STABILIZER LOCK.**
+
+The entire robot becomes a rigid firing platform.
+
+## 3.6–5.0s — BALLISTIC SOLUTION
+
+Hard cut to extreme close-ups.
+
+The orange eye sensor rapidly adjusts.
+
+Internal targeting optics rotate.
+
+A brief POV-style targeting view tracks across the distant skyline.
+
+Trajectory data resolves.
+
+The cannon makes several **tiny mechanical corrections** in elevation and azimuth.
+
+Cut back beneath the enormous barrel.
+
+Energy and pressure begin building inside the weapon.
+
+Internal mechanisms vibrate.
+
+The breech locks harder.
+
+A deep mechanical rumble grows rapidly.
+
+Dust around the robot begins trembling.
+
+Then—
+
+for a fraction of a second—
+
+**everything goes still.**
+
+## 5.0–5.8s — FIRE
+
+Extreme-low angle directly beside the cannon.
+
+**THE ARTILLERY PIECE FIRES.**
+
+A colossal muzzle blast erupts from the barrel.
+
+The entire machine violently recoils backward despite being braced.
+
+Its supporting arm digs deeper into the ground.
+
+Hydraulic suspension compresses.
+
+Dust, broken concrete and loose metal are blasted outward in every direction.
+
+The cannon recoils through its mounting rails and slams against the dampers.
+
+A single massive artillery shell tears upward into the sky.
+
+## 5.8–7.2s — BALLISTIC ARC
+
+Hard cut to an extreme-long telephoto shot.
+
+The shell climbs rapidly above the devastated landscape.
+
+Camera follows it from the side.
+
+It reaches the top of its trajectory—
+
+slows for an instant—
+
+then begins descending.
+
+The ruined city grows beneath it.
+
+The projectile accelerates downward in a steep ballistic arc.
+
+Cut to a distant city-level view.
+
+The shell becomes a tiny dark object falling directly toward the center of the metropolis.
+
+It disappears between the ruined towers.
+
+**Half-second silence.**
+
+## 7.2–8.6s — CITY-CENTER DETONATION
+
+A tiny white flash appears deep inside the city.
+
+Then—
+
+**THE ENTIRE CENTER OF THE CITY ERUPTS.**
+
+A gigantic orange-white explosion expands outward between the skyscrapers.
+
+The first shock front annihilates nearby ruined structures.
+
+Towers disappear behind the fireball.
+
+Secondary explosions ripple outward.
+
+Debris, dust and smoke are thrown high above the skyline.
+
+The fireball rapidly grows until it dominates the entire distant city.
+
+The scale must be enormous.
+
+The artillery mecha is nowhere near the blast; this is an **extreme long-range strike**.
+
+## 8.6–10.0s — DELAYED SHOCKWAVE
+
+**HARD CUT BACK BEHIND <<<image_1>>>.**
+
+Extreme-wide over-the-shoulder shot.
+
+The kneeling artillery mecha watches the distant city.
+
+The explosion appears far away on the horizon as a gigantic but distant burning mass.
+
+For one brief moment, the foreground is almost calm.
+
+Then the delayed shockwave arrives.
+
+A visible pressure wall races across the wasteland toward camera.
+
+**WHOOOOM.**
+
+Dust explodes upward across the entire foreground.
+
+Loose wreckage flips over.
+
+Small debris and sheets of metal are blown past the robot.
+
+Smoke and dirt engulf the camera.
+
+<<<image_1>>> lowers its head slightly against the blast but **does not move from the firing position**.
+
+The enormous cannon still vents smoke and residual heat behind it.
+
+Final frame:
+
+the robot remains kneeling and braced in the foreground while **a vast wall of dust sweeps past and the distant city burns beneath a towering mushrooming smoke column.**
+
+**Cut at exactly 10.0 seconds.**
+
+## Visual Style
+
+Realistic cinematic military science-fiction siege warfare.
+
+The sequence must emphasize **mass, preparation, extreme engagement distance, ballistic scale, and delayed physical consequences**.
+
+The robot must feel extremely heavy:
+
+**walk → stop → kneel → hand brace → cannon deploy → calculate → fire → recoil.**
+
+Do not make the cannon fire like a lightweight rifle.
+
+The recoil must visibly travel through:
+
+**barrel → mounting system → torso → arm brace → knee → ground.**
+
+The projectile must clearly follow a **high ballistic arc**, not travel like a straight laser.
+
+The city explosion should begin as a small distant flash before rapidly expanding into a catastrophic blast, emphasizing the enormous distance.
+
+The shockwave must **not arrive at the robot immediately**. First show the explosion in the distance, then after a short delay show the pressure front and dust reaching the firing position.
+
+## Sound Design
+
+**No BGM. No dialogue. No subtitles.**
+
+Heavy mechanical footsteps, hydraulic compression, armor creaking, stabilizer deployment, cannon elevation motors, targeting servos, breech locking, low pressure buildup, vibrating metal and distant battlefield ambience.
+
+The cannon firing must be the strongest mechanical sound:
+
+**deep ignition → colossal artillery blast → brutal recoil → mechanical damping.**
+
+After firing, briefly reduce the sound while following the shell.
+
+At the distant impact:
+
+**small delayed detonation → rapidly expanding deep explosion → multiple secondary blasts.**
+
+Then another short delay.
+
+Finally the shockwave reaches the robot with an enormous **low-frequency pressure roar**, followed by debris, dust, rattling armor and wind tearing across the ruined outskirts.

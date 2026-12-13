@@ -1,0 +1,187 @@
+# 10-SECOND MECHA PURSUIT — CONTROLLED DESCENT
+
+## Asset Bindings
+
+**<<<image_1>>> — White Mecha**
+White combat mecha. Strictly preserve its exact armor design, proportions, weapon systems, and thruster/booster configuration.
+
+**<<<image_2>>> — Black Mecha**
+Black combat mecha. Strictly preserve its exact armor design, sensor, proportions, mechanical construction, and **Minigun**.
+
+**<<<image_3>>> — Opening Shot**
+Use this image as the exact opening composition and starting state of the sequence.
+
+**<<<image_4>>> — Environment**
+A massive war-ravaged futuristic city filled with heavily damaged skyscrapers, exposed structural steel, broken concrete walls, smoke, dust, scattered fires, and enormous vertical drops between ruined levels.
+
+**Total duration: exactly 10.0 seconds.**
+
+## 0.0–1.0s — WHITE MECHA ESCAPES
+
+Continue directly from **<<<image_3>>>**.
+
+<<<image_1>>> is already airborne.
+
+Its thrusters ignite hard and the white mecha **flies rapidly away from the building and deeper into the ruined city.**
+
+Keep this extremely brief.
+
+**Exactly one second of <<<image_1>>> flying.**
+
+Then immediately cut away.
+
+## 1.0–2.8s — BLACK MECHA RUNS AND JUMPS
+
+Hard cut to **<<<image_2>>>**.
+
+The black mecha instantly starts **running at full speed across the ruined rooftop**, chasing after <<<image_1>>>.
+
+Heavy footsteps smash cracked concrete beneath it.
+
+While accelerating, <<<image_2>>> **moves the Minigun behind its back and securely stows it on the rear weapon mount**, completely freeing both hands.
+
+No stopping.
+
+No standing still.
+
+It reaches the edge—
+
+**and powerfully jumps off the building.**
+
+## 2.8–4.0s — FIST INTO THE WALL
+
+Instead of simply free-falling, <<<image_2>>> violently twists its body toward the vertical exterior wall of the skyscraper.
+
+Its arm swings forward—
+
+**THOOM!**
+
+The black mecha **punches one fist extremely deep into the concrete wall.**
+
+The entire forearm drives into the structure.
+
+Concrete bursts outward.
+
+Reinforcing steel bends and snaps.
+
+The embedded arm catches the enormous weight of the falling machine—
+
+but does **not stop the descent.**
+
+Gravity immediately drags <<<image_2>>> downward.
+
+## 4.0–7.1s — CARVING DOWN THE SKYSCRAPER
+
+Hard cut.
+
+**Extreme low-angle shot from street level looking almost vertically upward.**
+
+Far above, <<<image_2>>> appears relatively small against the enormous ruined skyscraper.
+
+It is rapidly **sliding downward along the vertical wall**, with its buried fist acting like a giant mechanical anchor.
+
+The embedded arm **rips a continuous trench through the building facade.**
+
+Concrete explodes continuously around it.
+
+Windows, wall panels, structural fragments, and twisted steel rain downward.
+
+A huge vertical scar is carved into the skyscraper behind the descending robot.
+
+The friction progressively reduces its falling speed.
+
+### CAMERA RAPIDLY ZOOMS IN
+
+Start extremely far away to establish the scale.
+
+Then zoom aggressively toward the falling <<<image_2>>>.
+
+As the camera closes the distance—
+
+**the shot begins shaking violently from the destruction.**
+
+Cut closer to the embedded arm.
+
+The fist remains buried deep inside the wall while the descending mass of the robot tears through concrete and reinforcement.
+
+Steel bends around the forearm.
+
+Concrete is pulverized into dust.
+
+Sparks erupt where metal scrapes against exposed structural beams.
+
+<<<image_2>>> continues sliding downward.
+
+**It never stops halfway down.**
+
+## 7.1–8.3s — RELEASE
+
+The ground rapidly approaches.
+
+<<<image_2>>> finally **rips its fist completely free from the wall.**
+
+A large chunk of concrete tears loose with it.
+
+The black mecha drops the remaining distance.
+
+Its body rotates upright.
+
+Legs extend downward.
+
+Arms spread slightly for balance.
+
+The Minigun remains securely mounted behind its back.
+
+## 8.3–10.0s — HEAVY LANDING
+
+**Low-angle wide shot from street level.**
+
+<<<image_2>>> crashes into the ground with enormous force.
+
+**BOOM.**
+
+Both feet slam into the devastated street.
+
+Its knees compress deeply under the impact.
+
+The pavement fractures outward in every direction.
+
+Broken concrete jumps from the ground.
+
+A massive cloud of **dust, smoke, and small debris erupts outward**, temporarily swallowing the lower half of the robot.
+
+The camera shakes hard from the impact.
+
+As the dust expands, <<<image_2>>> slowly raises its head.
+
+Its sensor remains locked in the direction **<<<image_1>>> escaped.**
+
+End with the black mecha standing inside the expanding dust cloud, ready to continue the pursuit.
+
+**Cut at exactly 10.0 seconds.**
+
+## Critical Motion Priority
+
+The motion must read clearly as:
+
+**RUN → STOW MINIGUN BEHIND BACK → JUMP → PUNCH FIST DEEP INTO WALL → GRAVITY PULLS ROBOT DOWN → FIST CARVES A LONG VERTICAL TRENCH THROUGH BUILDING → FALL SLOWS → RELEASE WALL → HEAVY LANDING.**
+
+The fist **does not grab the edge of the building** and the robot does **not climb**.
+
+It deliberately punches deeply into the **vertical wall** and lets its own falling mass drag the embedded fist downward through the structure as a braking mechanism.
+
+The low-angle shot must strongly communicate scale:
+
+**tiny black robot high above → long destructive slide → rapid camera zoom → violent close-up vibration → ground impact.**
+
+## Sound Design
+
+**No BGM. No dialogue. No subtitles.**
+
+Use only heavy mechanical footsteps, Minigun mount-lock sounds, hydraulic strain, jump impact, concrete rupture, steel bending, continuous wall grinding, falling debris, servo load, wind rush, armor vibration, and the final massive landing impact.
+
+During the wall-slide sequence, emphasize the continuous sound of:
+
+**concrete tearing + metal grinding + structural collapse + hydraulic strain.**
+
+The final landing must be the strongest low-frequency impact in the sequence.

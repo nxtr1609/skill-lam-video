@@ -1,0 +1,207 @@
+# 10-SECOND HEAVY MECHA VS GIANT INSECT SWARM
+
+## Asset Bindings
+
+* **<<<image_1>>>:** Heavy white combat mecha. Strictly preserve its exact dirty white armor, orange visor, massive industrial proportions, heavy legs, exposed hydraulic systems, large rear-mounted cylindrical weapon/launcher, left-side equipment block, and bulky forearm systems.
+* **<<<image_2>>>:** Giant alien insect. Preserve the same huge arthropod anatomy: dark blue-purple armored exoskeleton, multiple legs, large mandibles/claws, segmented tail, glowing violet compound eyes, and four enormous translucent violet-blue wings.
+* **<<<image_3>>>:** Environment reference. Alien fungal planet settlement overrun by gigantic mushroom-like trees and fungal towers, dense organic growth, makeshift human structures, industrial ruins, fire lines, smoke, soldiers in protective gear, and oppressive spores filling the air.
+
+**Total duration: exactly 10.0 seconds.**
+
+## 0.0–1.8s — SWARM BREAKS THROUGH
+
+Extreme-wide low-angle shot across the fungal settlement.
+
+The heavy mecha from **<<<image_1>>>** is already standing in the middle of a defensive line while dozens of soldiers retreat behind barricades.
+
+A violent buzzing roar rapidly grows.
+
+From between the gigantic mushroom trunks ahead, **multiple giant insects of <<<image_2>>> type burst into view**, flying low and fast over the settlement.
+
+One insect dives directly toward the mecha.
+
+<<<image_1>>> immediately raises both arms.
+
+Its forearm systems lock forward.
+
+The large rear-mounted cylindrical weapon rotates into firing alignment.
+
+No hesitation.
+
+## 1.8–3.5s — POINT-BLANK INTERCEPTION
+
+Hard cut to an aggressive close-medium shot.
+
+The first insect slams toward <<<image_1>>> with mandibles open.
+
+The mecha fires a brutal short-range burst.
+
+Impact detonates against the creature’s front exoskeleton, blasting fragments and violet fluid-like energy sparks outward.
+
+But the insect keeps coming.
+
+It collides with the mecha’s left shoulder.
+
+The entire machine is forced half a step backward.
+
+Hydraulics compress.
+
+Armor grinds against chitin.
+
+The insect claws rapidly rake across the chest plating.
+
+<<<image_1>>> violently grabs one of its forelimbs with both hands and **rips the creature sideways into the ground**.
+
+The enormous insect crashes through market structures and fungal growth.
+
+## 3.5–5.2s — MORE INSECTS ATTACK
+
+Camera whip-pans upward.
+
+Two more giant insects dive from opposite directions.
+
+<<<image_1>>> pivots hard.
+
+The rear cannon/launcher fires once toward the first attacker.
+
+A massive projectile detonates directly into its wing root.
+
+One translucent wing tears apart.
+
+The insect spins uncontrollably into a giant mushroom trunk.
+
+At the same instant, the second insect reaches the mecha from behind.
+
+It clamps onto the armor and begins climbing across the back.
+
+Extreme close-up:
+
+hooked legs scrape across white armor—
+
+mandibles hammer against plating—
+
+violet wings beat violently around the machine.
+
+<<<image_1>>> reaches backward, grabs the insect by its thorax and **violently slams it over the shoulder into the ground in front of itself**.
+
+## 5.2–6.8s — BRUTAL GROUND FINISH
+
+Low close shot.
+
+The insect hits the ground on its back, legs thrashing.
+
+Before it can recover—
+
+<<<image_1>>> stomps one massive foot onto its torso.
+
+**CRUNCH.**
+
+The alien shell fractures under the mecha’s weight.
+
+The creature violently twists and tries to stab upward with its forelimbs.
+
+<<<image_1>>> immediately drives one reinforced forearm down into the insect’s head and pins it against the ground.
+
+A second heavy downward strike follows.
+
+The creature stops moving.
+
+No pause.
+
+The mecha instantly looks up.
+
+## 6.8–8.3s — SWARM DESCENT
+
+Hard cut to a wide frontal shot.
+
+The sky above the fungal city darkens.
+
+**Dozens more giant insects are now diving toward the settlement.**
+
+Their enormous translucent wings fill the air.
+
+Soldiers below scatter.
+
+Spores, dust, embers and fungal debris are blasted outward by the downdraft.
+
+<<<image_1>>> braces.
+
+Its legs spread wide.
+
+The rear-mounted cylindrical weapon raises steeply.
+
+Both forearm systems charge with orange light.
+
+Mechanical locks slam into place.
+
+The mecha is no longer fighting one creature.
+
+It is preparing to stop the entire swarm.
+
+## 8.3–10.0s — FULL DEFENSIVE FIRE
+
+Extreme-low frontal shot directly beneath the heavy mecha.
+
+The first wave dives into range.
+
+<<<image_1>>> opens fire with everything.
+
+The rear weapon fires a massive explosive round upward.
+
+Both arm systems unleash rapid heavy fire into the descending insects.
+
+Multiple impacts erupt across the swarm.
+
+One insect is struck through the thorax and tumbles downward.
+
+Another loses a wing and crashes through a fungal tower.
+
+A third explodes against the defensive perimeter in a storm of shattered chitin and glowing fragments.
+
+Camera pulls backward rapidly as the whole sky fills with:
+
+**gunfire → insect wings → explosions → fungal debris → smoke → spores.**
+
+The heavy mecha remains planted at the center of the defensive line, firing continuously into the incoming swarm.
+
+**Cut at exactly 10.0 seconds with the battle still escalating.**
+
+## Visual Style
+
+Cinematic military sci-fi on an alien fungal planet.
+
+The core contrast must be clear:
+
+**<<<image_1>>> = overwhelming weight, stability, industrial firepower, hydraulic strength.**
+
+**<<<image_2>>> insects = speed, numbers, aerial mobility, violent organic movement, claws, mandibles, wings and swarm pressure.**
+
+Do not make the insects hover passively.
+
+They should constantly:
+
+**dive → strike → grab → climb → slash → get thrown → crash → attack again.**
+
+The mecha must react with heavy mechanical force:
+
+**brace → absorb impact → grab → throw → stomp → fire → pivot → suppress.**
+
+Keep the action fast and aggressive but readable.
+
+Use low-angle tracking, close armor-level shots, whip-pans, hard cuts, brief insect POV-style dives, and wide swarm shots to preserve scale.
+
+The environment must react physically to the battle: giant mushroom trunks crack, fungal growth tears apart, spores explode into the air, market structures collapse, barricades flip over, soldiers scatter, and fires spread through broken structures.
+
+## Sound Design
+
+**No BGM. No dialogue. No subtitles.**
+
+Use only battle and environmental sound:
+
+heavy mechanical footsteps, hydraulic strain, servo motors, weapon locks, cannon recoil, rapid gunfire, explosive impacts, armor grinding, chitin cracking, giant insect wingbeats, mandible snaps, claw scraping, fungal structures tearing apart, debris falling, distant soldiers shouting indistinctly, wind, fire and constant low fungal-environment ambience.
+
+The insect swarm should have a deep layered buzzing sound that grows dramatically as more creatures enter the sky.
+
+At the final defensive barrage, combine:
+
+**heavy cannon blast + automatic fire + insect screams + wingbeats + repeated airborne explosions + collapsing fungal structures.**

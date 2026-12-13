@@ -1,0 +1,330 @@
+# PALE SENTINEL — LAST STAND, WALLBREACH REVEAL
+
+## ASSET BINDINGS
+
+**<<<image_1>>> — PALE SENTINEL**
+Use this image as the strict identity reference for the defending mech. Preserve the exact white-and-gray humanoid assault-frame design, cyan visor, backpack / thruster unit, body proportions, heavy mechanical construction, and long rail rifle. The mech is over 10 meters tall. Do not redesign it.
+
+**<<<image_2>>> — SMALL / MEDIUM BUG SWARM**
+Use this image as the visual reference for the invading bugs. Preserve the black-purple-green insectoid appearance, segmented armored bodies, multiple articulated legs, mantis-like claws, and aggressive bio-organic construction. The main attacking bugs in this scene are over 3 meters tall and approximately 5 meters long.
+
+**<<<image_3>>> — GIANT BUG**
+Use this image as the strict identity reference for the colossal surprise attacker. Preserve its enormous multi-legged body, massive armored shell, thick pillar-like legs, tentacle-like mouth appendages, dark organic coloration, and kaiju-scale presence. The creature must clearly appear over 20 meters tall and significantly larger than PALE SENTINEL.
+
+**<<<image_4>>> — ENVIRONMENT**
+Use this image as the primary battlefield reference. Preserve the ruined infested industrial city, wet broken road, damaged structures, fungal / nest contamination, smoke, debris, gray stormy sky, and especially the large wall positioned behind and to the left of the mech.
+
+## DURATION
+
+**Total duration: exactly 10.0 seconds.**
+
+## CORE ACTION RULE
+
+Start immediately in full combat.
+
+PALE SENTINEL is already standing its ground and firing continuously into the advancing bug swarm. The sequence must feel aggressive, violent, fast, and heavily edited with clear hard cuts.
+
+The action progression must be:
+
+**Mech holding the line and firing → extreme close-up of the rifle firing continuously → bugs being killed nonstop → frontal shot of the mech still firing → wall behind the mech violently explodes → colossal bug emerges → camera zooms tightly over the mech's shoulder toward the giant bug → brief slow-motion reveal → wide shot as the mech slowly turns toward the monster → cut to black.**
+
+No wasted setup time.
+
+---
+
+## TIMELINE
+
+### 0.0–2.0s — HOLDING THE LINE
+
+Start immediately with a low, wide combat shot.
+
+PALE SENTINEL is already standing firmly in the middle of the ruined street, holding the defensive line while a large pack of insectoid creatures charges directly toward it.
+
+The mech fires powerful repeated bursts from its rail rifle from the very first frame.
+
+Each burst tears into the approaching swarm.
+
+Several bugs are struck almost simultaneously, their armored bodies violently thrown backward, legs collapsing beneath them as additional creatures continue rushing through the wreckage.
+
+PALE SENTINEL remains planted like a mobile fortress.
+
+Its feet dig firmly into the cracked wet pavement.
+
+The upper torso pivots aggressively from target to target while the weapon keeps firing.
+
+Strong muzzle flashes illuminate the white armor.
+
+Mechanical recoil shakes the arms and shoulders with every shot.
+
+The firing never stops.
+
+---
+
+### 2.0–3.3s — EXTREME CLOSE-UP OF THE WEAPON
+
+**HARD CUT.**
+
+Extreme close-up directly onto the rail rifle.
+
+Fill most of the frame with the weapon.
+
+The rifle is firing continuously.
+
+Show violent mechanical cycling:
+
+* barrel vibration,
+* sliding weapon components,
+* recoil mechanisms slamming backward,
+* glowing internal weapon elements,
+* repeated muzzle flashes,
+* hot vapor and smoke,
+* mechanical housings shaking under sustained fire.
+
+Each shot should feel extremely powerful and heavy.
+
+The camera stays very close to the weapon so the viewer feels the mechanical violence of the firing system.
+
+No slow motion.
+
+Fast, brutal, mechanical.
+
+---
+
+### 3.3–4.8s — THE BUG SWARM IS SLAUGHTERED
+
+**HARD CUT.**
+
+Cut directly to the bugs being hit.
+
+Multiple 3-meter-tall, 5-meter-long creatures rush through the ruined street when the incoming rail fire tears through them.
+
+Show continuous destruction.
+
+One bug is struck through the upper torso and thrown sideways.
+
+Another has its front legs shattered and crashes into the ground.
+
+Another impact tears open its armored carapace.
+
+A second burst cuts through several creatures behind it.
+
+Bodies slam into debris.
+
+Broken legs, armor fragments, biological fluids, dust, and pieces of pavement scatter across the battlefield.
+
+The camera tracks laterally along the impact line as PALE SENTINEL's gunfire continuously cuts through the swarm.
+
+The bugs keep charging.
+
+The mech keeps killing them.
+
+The battlefield should feel overwhelmed by nonstop defensive fire.
+
+---
+
+### 4.8–6.2s — FRONTAL MECH SHOT / SOMETHING BEHIND IT
+
+**HARD CUT.**
+
+Place the camera directly in front of PALE SENTINEL.
+
+Low-angle frontal shot.
+
+The mech dominates the center of the frame.
+
+It continues firing directly past the camera toward the bugs.
+
+The cyan visor glows through smoke.
+
+The rail rifle flashes violently again and again.
+
+Its armor and shoulders shake under recoil.
+
+Dead and wounded bugs collapse through the foreground.
+
+The mech never stops firing.
+
+Then—
+
+The massive wall behind PALE SENTINEL suddenly **SHAKES VIOLENTLY**.
+
+Dust falls from the structure.
+
+Large cracks instantly spread across the concrete.
+
+The entire environment vibrates.
+
+PALE SENTINEL is still focused forward and continues firing.
+
+A second, much heavier impact hits from behind the wall.
+
+Concrete bulges outward.
+
+Steel reinforcement twists.
+
+The wall begins to break.
+
+---
+
+### 6.2–8.2s — GIANT BUG WALLBREACH
+
+**THE WALL EXPLODES.**
+
+A colossal impact blasts the entire structure outward behind PALE SENTINEL.
+
+Concrete slabs, bricks, metal beams, dust, and shattered structural fragments explode into the street.
+
+Immediately **HARD CUT** into a tight **over-the-shoulder shot behind PALE SENTINEL**.
+
+The mech occupies the near foreground and is intentionally slightly out of focus.
+
+The camera focus rapidly shifts beyond the mech's shoulder.
+
+The gigantic bug bursts through the ruined wall.
+
+Its enormous armored head violently punches through first.
+
+Then its huge front legs crash through the collapsing structure.
+
+Its massive body forces the remaining wall apart.
+
+At the exact moment the creature fully emerges—
+
+**VERY BRIEF SLOW MOTION.**
+
+Focus entirely on the giant bug.
+
+The mech remains blurred in the foreground.
+
+Concrete fragments float through the air.
+
+Dust expands around the monster.
+
+Steel beams spin through the smoke.
+
+Its enormous tusks, tentacle mouthparts, layered armor plates, and massive legs become clearly visible.
+
+The creature towers over PALE SENTINEL.
+
+This must feel like a sudden **BOSS REVEAL**.
+
+Hold the slow-motion moment only briefly.
+
+Then immediately snap back to normal speed.
+
+---
+
+### 8.2–10.0s — TURN TOWARD THE REAL THREAT
+
+**HARD CUT TO A WIDE SHOT.**
+
+Show the complete scale relationship.
+
+PALE SENTINEL stands in the foreground or middle ground.
+
+The destroyed wall fills the background.
+
+Behind it, the colossal 20-meter-plus bug now dominates the scene.
+
+Dust continues pouring through the breach.
+
+Huge pieces of rubble continue falling from the structure.
+
+The smaller bugs remain scattered across the battlefield.
+
+PALE SENTINEL stops firing.
+
+The rifle lowers slightly.
+
+The mech's head turns first.
+
+Then its shoulders rotate.
+
+Then the entire upper torso slowly turns toward the enormous creature behind it.
+
+The giant bug looms over the mech through smoke and falling debris.
+
+PALE SENTINEL finally faces the new enemy.
+
+Hold the confrontation for only a fraction of a second.
+
+**CUT TO BLACK.**
+
+---
+
+## VISUAL STYLE
+
+Cinematic military sci-fi combat with aggressive editing and monster-horror escalation.
+
+The first half must feel like an intense defensive last stand.
+
+The mech should behave like a heavily armored mobile gun platform:
+
+* powerful recoil,
+* heavy stance,
+* clear foot placement,
+* strong mechanical vibration,
+* aggressive torso tracking,
+* nonstop weapon fire.
+
+The medium bugs should die rapidly and violently under overwhelming firepower.
+
+The second half must suddenly shift the scale of the battle.
+
+The giant bug's arrival should feel dramatically more dangerous than everything before it.
+
+The wall destruction must have enormous physical force:
+
+* large concrete slabs,
+* pulverized dust,
+* twisting reinforcement steel,
+* flying debris,
+* shockwave pressure,
+* heavy environmental vibration.
+
+Use hard cuts aggressively.
+
+Keep motion fast but readable.
+
+No excessive blur.
+
+Use slow motion **only** during the giant bug's wallbreach reveal.
+
+The giant creature must feel enormous enough that PALE SENTINEL suddenly appears small by comparison.
+
+---
+
+## SOUND DESIGN
+
+**No BGM.**
+**No dialogue.**
+**No subtitles.**
+
+Use only physical combat and environmental sound:
+
+* extremely heavy rail rifle firing
+* repeated weapon recoil
+* mechanical weapon cycling
+* metallic vibration through the mech's arms
+* hydraulic and servo movement
+* heavy mech foot stabilization
+* bugs screaming and chittering
+* rail impacts tearing into armored carapaces
+* bodies crashing across pavement
+* biological armor breaking
+* debris scattering
+* distant battlefield explosions
+* environmental wind
+* concrete beginning to crack behind the mech
+* deep structural vibration
+* massive impact behind the wall
+* steel reinforcement tearing
+* enormous wall explosion
+* concrete slabs crashing down
+* debris flying through the air
+* dense dust blast
+* colossal creature roar
+* giant legs smashing through the ruined structure
+* deep ground-shaking footsteps
+* falling rubble after the reveal
+* sudden heavy silence immediately before the final **CUT TO BLACK**.

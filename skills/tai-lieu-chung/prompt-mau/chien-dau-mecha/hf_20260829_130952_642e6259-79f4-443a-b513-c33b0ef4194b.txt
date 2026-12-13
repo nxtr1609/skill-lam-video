@@ -1,0 +1,158 @@
+10-SECOND HIGH-INTENSITY MECHA BATTLE
+Asset Bindings
+<<<image_1>>>: High-mobility white/navy melee mecha. Preserve its exact armor, blue sensor lights, large wing/thruster assemblies, proportions and mechanical details. Its primary weapon is the long double-ended plasma scythe, with bright cyan plasma blades.
+<<<image_2>>>: Massive heavy white/tan assault mecha. Preserve its extremely thick armor, red sensor, huge shoulders, heavy proportions and mechanical construction. Its primary weapon is the enormous two-handed plasma breaker/hammer, with a glowing red-orange plasma cutting edge.
+<<<image_3>>>: Environment reference. Vast war-destroyed futuristic city with enormous damaged structures, elevated walkways, ruined roads, abandoned vehicles, collapsed architecture, exposed steel, smoke and distant fires.
+
+Total duration: exactly 10.0 seconds.
+
+0.0–2.0s — FULL-SPEED COLLISION
+
+Extreme-wide low-angle shot down the devastated avenue.
+
+Both robots are already charging directly toward each other at maximum speed.
+
+<<<image_1>>> blasts forward with repeated backpack and wing-thruster bursts, holding the double plasma scythe low beside its body.
+
+<<<image_2>>> thunders straight toward it, every massive footstep cracking pavement, dragging the gigantic plasma breaker beside the ground.
+
+At the final meters, <<<image_2>>> suddenly plants one foot and swings the enormous weapon horizontally with its entire torso.
+
+<<<image_1>>> fires its thrusters and jumps directly over the blade by centimeters, rotating in mid-air.
+
+While passing above <<<image_2>>>, it whips one end of the plasma scythe downward toward the heavy mecha’s head.
+
+<<<image_2>>> violently raises the breaker shaft—
+
+CLANG.
+
+The weapons collide above its head in an explosion of plasma sparks.
+
+2.0–4.0s — RELENTLESS CLOSE COMBAT
+
+Hard cut to an aggressive armor-level tracking shot.
+
+<<<image_1>>> lands and immediately attacks without resetting its stance.
+
+The double-ended scythe becomes a continuous rotating assault:
+
+low sweep → reverse diagonal slash → shaft strike → opposite plasma blade thrust.
+
+<<<image_2>>> blocks the first strike with the breaker handle.
+
+The second plasma blade scrapes across its shoulder armor, throwing molten fragments.
+
+The heavy mecha suddenly drives forward through the attack and shoulder-checks <<<image_1>>> with its entire mass.
+
+<<<image_1>>> is violently thrown backward—
+
+—but fires its rear thrusters before touching the ground, flips sideways through the air and lands against the side of a ruined building.
+
+Its feet hit the vertical wall.
+
+The wall cracks.
+
+It immediately kicks off.
+
+4.0–6.0s — AERIAL COUNTERATTACK
+
+Low-angle camera violently tilts upward.
+
+<<<image_1>>> launches off the building like a projectile, both wing thrusters exploding at full output.
+
+It spins the double plasma scythe around its body and dives directly toward <<<image_2>>>.
+
+The heavy mecha swings upward.
+
+<<<image_1>>> twists around the enormous red plasma edge at the last possible instant.
+
+The breaker misses by centimeters and smashes into the building behind them.
+
+The entire lower facade erupts outward.
+
+Concrete, steel and glass collapse into the street.
+
+Before <<<image_2>>> can pull the enormous weapon free, <<<image_1>>> lands directly on its weapon shaft, runs two steps along it, then kicks violently into the heavy mecha’s face armor.
+
+Its head snaps backward.
+
+6.0–8.0s — HEAVY MECHA COUNTER
+
+Camera whip-orbits around the impact.
+
+<<<image_1>>> jumps away—
+
+<<<image_2>>> suddenly rips the embedded breaker completely through the ruined building, tearing out a massive section of wall with it.
+
+Without stopping the momentum, the heavy mecha rotates its entire body and performs a devastating full-power horizontal swing.
+
+<<<image_1>>> raises the center shaft of its plasma scythe to block.
+
+MASSIVE IMPACT.
+
+The smaller machine is launched across the street like a projectile.
+
+It smashes through an abandoned vehicle, bounces once across broken pavement and slides violently through debris.
+
+But before the slide even finishes—
+
+its backpack thrusters ignite.
+
+<<<image_1>>> violently twists upright and rockets straight back toward the heavy mecha.
+
+8.0–10.0s — SECOND HEAD-ON CLASH
+
+Front-facing handheld camera races backward.
+
+<<<image_2>>> sees it coming and immediately charges too.
+
+The heavy mecha raises the enormous plasma breaker overhead with both hands.
+
+<<<image_1>>> lowers its body almost parallel to the ground, wing thrusters screaming at maximum output, double plasma scythe pulled behind its body.
+
+Both accelerate directly toward each other.
+
+At point-blank range—
+
+<<<image_2>>> brings the gigantic red plasma weapon straight down with full body weight.
+
+<<<image_1>>> simultaneously twists upward and swings both cyan plasma blades through a violent rising rotational strike.
+
+THE THREE PLASMA EDGES COLLIDE.
+
+A massive cyan-red plasma flash fills the street.
+
+The shock throws dust, shattered glass, loose metal and burning debris outward in every direction.
+
+Camera violently shakes and pulls backward from the impact.
+
+Cut immediately at the moment of maximum collision — neither robot has won yet.
+
+Visual Style
+
+Extremely aggressive cinematic heavy-mecha combat.
+
+The contrast between the machines must drive the choreography:
+
+<<<image_1>>> = speed, aerial mobility, rotations, rapid direction changes, wall movement, chained attacks.
+
+<<<image_2>>> = overwhelming mass, enormous weapon momentum, armor, brute-force counters and environmental destruction.
+
+No standing around.
+No posing after attacks.
+No repeated reset to neutral stance.
+No slow-motion unless required for a single extremely brief impact beat.
+
+Every missed heavy attack must continue naturally into the environment. Buildings crack, vehicles are crushed, pavement fractures and debris reacts to the machines' mass.
+
+Camera stays inside the fight: extreme-low tracking, armor-level pursuit, whip-orbits, rapid push-ins and hard cuts.
+
+Fast and violent, but every major attack must remain visually readable.
+
+Sound Design
+
+No BGM. No dialogue. No subtitles.
+
+Heavy mechanical sprinting, screaming servos, hydraulic strain, explosive thruster ignition, plasma hum, plasma blades tearing through air, massive weapon impacts, armor scraping, concrete cracking, vehicle destruction, collapsing structures, metal debris and distant fires.
+
+The final weapon collision at 9–10 seconds must be the loudest event: an enormous metallic-plasma impact followed by a violent energy discharge and environmental shockwave.

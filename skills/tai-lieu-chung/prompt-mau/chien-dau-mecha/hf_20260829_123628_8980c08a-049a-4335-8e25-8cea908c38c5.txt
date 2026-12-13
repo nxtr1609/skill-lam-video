@@ -1,0 +1,191 @@
+10-SECOND HIGH-INTENSITY MECHA COMBAT
+Asset Bindings
+<<<image_1>>> — PALE SENTINEL: white/light-gray combat mecha. Strictly preserve its armor, cyan visor, proportions, backpack and leg thrusters, mechanical structure. For this battle, its right hand and forearm can become violently electrically charged, while its left arm carries a heavy shield.
+<<<image_2>>> — GRIM BASTION: dark-gray heavy combat mecha. Strictly preserve its bulky armor, orange/red sensor, proportions, backpack thrusters and mechanical construction. It uses two plasma blades, one in each hand.
+<<<image_3>>> — Environment: devastated war-torn megacity. Collapsed skyscrapers, wrecked vehicles, shattered concrete, exposed steel, smoke, scattered fires and enormous debris filling the avenue.
+
+Total duration: exactly 10.0 seconds.
+
+0.0–2.0s — FULL-SPEED COLLISION
+
+Extreme-low-angle handheld tracking shot rushing backward directly in front of both machines.
+
+<<<image_1>>> and <<<image_2>>> are already sprinting directly toward each other at full combat speed.
+
+Their final steps crack the ruined pavement.
+
+<<<image_1>>> violently charges its right fist with surging cyan-white electricity and drives forward behind its shield.
+
+<<<image_2>>> ignites both plasma blades and launches itself forward with a brutal backpack-thruster burst.
+
+They collide.
+
+<<<image_2>>> immediately unleashes a rapid alternating combination — right slash, left reverse slash, spinning follow-through.
+
+<<<image_1>>> barely catches the first strike on its shield, twists away from the second by centimeters, then smashes the shield directly into <<<image_2>>>’s torso.
+
+The impact throws sparks and armor fragments everywhere.
+
+Neither machine disengages.
+
+They remain almost chest-to-chest and keep attacking.
+
+2.0–4.0s — ARM CUT OFF
+
+Hard cut to an extremely close side-tracking shot.
+
+<<<image_2>>> instantly recovers and becomes even more aggressive.
+
+One plasma blade hammers against the shield while the second repeatedly attacks around its edge.
+
+<<<image_1>>> violently punches back with its electrically charged right fist.
+
+<<<image_2>>> jerks its head aside — the electrified fist misses the face by centimeters and blasts fragments from the ruined wall behind it.
+
+Before <<<image_1>>> can retract its arm, <<<image_2>>> suddenly steps inside, rotates its entire torso and performs a savage rising plasma slash.
+
+The blade cuts completely through <<<image_1>>>’s left arm at the elbow.
+
+The entire forearm and shield are severed in motion.
+
+They spin violently through the air and smash through a wrecked vehicle.
+
+Sparks and electrical cables erupt from the open joint.
+
+<<<image_1>>> does not stop.
+
+Its body is still being thrown sideways by the amputation when its remaining foot digs into the street, tears a trench through broken concrete, and forces the machine back toward its opponent.
+
+4.0–6.0s — EXECUTION ATTEMPT
+
+Violent handheld close-medium shot circling both mecha.
+
+<<<image_2>>> immediately attacks the wounded machine.
+
+No pause.
+
+No posing.
+
+Both plasma blades become a relentless close-range barrage.
+
+<<<image_1>>> retreats only centimeters at a time — head slip, torso twist, shoulder roll, backward step — every blade missing its head, neck or chest by almost nothing.
+
+One slash scrapes across the white chest armor and showers the camera with sparks.
+
+Another cuts through wreckage beside its head.
+
+<<<image_2>>> suddenly drives forward with its entire body and raises both plasma blades for a crossing decapitation strike.
+
+<<<image_1>>> appears completely trapped.
+
+The blades accelerate toward its neck—
+
+6.0–7.6s — DUCK, DRIVE THROUGH, GET BEHIND
+
+At the absolute last instant, <<<image_1>>> violently drops beneath the crossing blades.
+
+Both plasma blades scream across the air centimeters above its helmet.
+
+But <<<image_1>>> does not simply crouch.
+
+Its leg and backpack thrusters detonate simultaneously.
+
+From the low position it rockets forward, shoulder-checking directly into <<<image_2>>>’s abdomen while passing underneath its extended arms.
+
+The impact violently folds <<<image_2>>> forward.
+
+<<<image_1>>> keeps moving.
+
+It plants one foot beside the enemy, pivots explosively around its hip, slides around the torso and whips itself directly behind <<<image_2>>> before the dark machine can recover.
+
+Camera performs an aggressive whip-orbit around them, following the maneuver continuously.
+
+<<<image_2>>> immediately tries to spin around.
+
+Too slow.
+
+7.6–10.0s — HEART-PUNCH FINISHER
+
+HARD CUT TO THE FRONT OF <<<image_2>>>.
+
+Close-medium frontal shot.
+
+<<<image_2>>> violently begins turning its head toward something behind it.
+
+Its orange sensor catches <<<image_1>>> for only a fraction of a second.
+
+Suddenly—
+
+BOOM.
+
+Its entire torso violently snaps forward.
+
+A cyan-white electrically charged mechanical hand EXPLODES THROUGH THE CENTER OF ITS CHEST FROM BEHIND.
+
+The strike tears straight through armor plating and internal machinery.
+
+Chest plates burst outward toward camera.
+
+Mechanical fragments, molten debris, sparks and violent electrical arcs erupt across the frame.
+
+<<<image_1>>>’s forearm is buried completely through <<<image_2>>>’s torso.
+
+The electricity surges directly through the enemy’s internal frame.
+
+Its orange eye flickers violently.
+
+Once.
+
+Twice.
+
+BLACK.
+
+Both plasma blades instantly extinguish.
+
+The fingers open.
+
+The arms fall completely loose.
+
+The shoulders collapse.
+
+The head drops forward.
+
+Every joint suddenly loses tension.
+
+<<<image_2>>> becomes completely limp like a puppet whose strings have been cut, its enormous dead weight hanging from <<<image_1>>>’s arm for one brutal instant.
+
+<<<image_1>>> remains directly behind it — left arm severed and still sparking, right arm punched completely through the enemy’s chest.
+
+End immediately on that image.
+
+Visual Style
+
+Extremely aggressive cinematic mecha close combat.
+
+Fast, brutal, dangerous, continuous — but always readable.
+
+The robots must fight with enormous mechanical weight and inertia. Every dodge happens at the last possible instant. Every missed attack must continue physically into the environment. Every hit must produce a visible reaction through the entire machine.
+
+No floating choreography.
+No slow posing between attacks.
+No resetting combat stance after every move.
+No static camera.
+No excessive motion blur.
+
+Use extreme-low tracking, violent handheld pursuit, close armor-level tracking, whip-orbits and hard cuts. The camera should feel physically dragged around by the fight.
+
+The severed shield arm must remain missing from 4.0s onward.
+
+Sound Design
+
+No BGM. No dialogue. No subtitles.
+
+Heavy sprinting mechanical footsteps, pavement cracking, screaming servos, hydraulic strain, thruster detonations, plasma ignition, extremely fast blade swings, shield impacts, armor scraping, electrical crackling, metal tearing, severed machinery hitting wreckage, concrete destruction and distant ruined-city ambience.
+
+At 7.6–10.0s, temporarily suppress the surrounding combat noise immediately before the final strike.
+
+Then make the chest penetration the loudest event of the entire sequence:
+
+massive metallic impact → armor rupture → internal machinery destruction → violent electrical discharge.
+
+As <<<image_2>>> goes limp, its plasma blades shut off and all mechanical operating sounds rapidly die away, leaving only electrical crackling from the destroyed chest and distant fires.

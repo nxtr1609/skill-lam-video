@@ -1,0 +1,43 @@
+10-SECOND CINEMATIC MECHA EXECUTION BATTLE
+
+<<<image_1>>> — Use this image as Character A, the heavy industrial combat robot. Preserve its exact bulky body, weathered white armor, twin rear thrusters, integrated flamethrower / heavy industrial weapon, claw manipulator arm, thick hoses, heavy mechanical proportions, and brutal close-range combat silhouette.
+
+<<<image_2>>> — Use this image as Character B, the bug-infested mech. Preserve its exact corrupted identity: damaged military mech frame overrun by organic infestation, torn armor, fleshy growths, web-like slime, exposed internal cavity, parasite mass inside the torso, infected limbs, and biomechanical horror appearance.
+
+<<<image_3>>> — Use this image as the environment reference. Preserve the same ruined infected city battlefield: devastated streets, collapsed structures, wet ground, fungus growths, insect-like nesting material, webbing stretched across ruined buildings, scattered wreckage, smoke, gray overcast sky, and a cold post-battle atmosphere.
+
+Create a 10-second ultra-cinematic battle sequence. Total duration must be exactly 10.0 seconds.
+
+Core rule:
+The fight begins immediately at the first frame. At 0.0 seconds both robots are already at close range and actively fighting. Do not waste time on an approach.
+
+Combat tone:
+Savage, brutal, heavy, and desperate. The fight must include close-range weapon clashes, dodging, ducking, sidestepping, body rotation, arm trapping, footwork, near-miss attacks, and violent grappling. Keep the action aggressive but readable.
+
+Slow motion rule:
+Use slow motion only for one extreme near-miss dodge or for the final killing moment. Do not use slow motion anywhere else.
+
+Timeline:
+
+0.0s–2.0s
+Start in the middle of the fight. Close dynamic medium shot. Character B is already lunging in with a savage infected strike, using its corrupted arm and body mass to smash toward Character A. Character A twists aside, lowers its torso, drags one heavy foot through the wet street, and narrowly avoids the blow. Character A counters instantly with a short flamethrower burst and a brutal shove, forcing Character B sideways into wreckage. Sparks, slime, and debris fly outward.
+
+2.0s–4.0s
+Hard cut to a low side tracking shot. Character B recovers violently and attacks again, swinging its infested arm and trying to grab or pin Character A. Character A blocks with its claw arm, rotates its shoulders, steps across Character B’s angle, and slips partly to the side. Both machines stay almost chest-to-chest, exchanging close strikes, body checks, and partial blocks. Character A uses heavy footwork and torso turning to keep control of the distance.
+
+4.0s–6.0s
+Close handheld shot. Character B lashes out again at extremely close range. Character A ducks under the attack at the last instant, passing just beneath the infected limb by centimeters. Use a very brief slow-motion beat only at this near-miss dodge, emphasizing the claws and slime passing just over Character A’s armor. Then snap immediately back to full speed. Character A rises from the dodge with a crushing counterblow that staggers Character B and exposes the infected torso cavity.
+
+6.0s–8.0s
+Low-angle close-medium shot. Character A presses the advantage mercilessly. It traps Character B’s weapon side with one arm, batters the upper body aside, and drives forward with overwhelming mechanical force. Character B tries to resist, stumbling backward through the wet ruined street while the swollen infested torso opens into view. Character A lowers its flamethrower weapon and lines up the killing thrust at near-zero distance.
+
+8.0s–10.0s
+Final execution. Character A violently drives the flamethrower nozzle deep into Character B’s exposed infested torso cavity. Use a short slow-motion moment only at the instant of penetration, emphasizing armor splitting, wet organic rupture, and the weapon punching inward. Then return instantly to full speed as Character A unleashes a full blast of fire directly inside the body. Flames erupt from the cavity, from cracks in the armor, and from the infested openings. The larva inside releases a horrifying shriek of pain from deep within the torso as the entire infected mech convulsively burns. Fire, smoke, burning slime, and sparks burst outward. Character B collapses or drops to its knees, burning from within. End on Character A standing over the ruined, burning infected mech in the devastated infested city.
+
+Visual style:
+Ultra-detailed realistic cinematic military sci-fi mixed with biomechanical horror. Emphasize heavy close-range combat, violent physicality, strong mechanical weight, readable choreography, infected organic textures, wet reflections, smoke, fire, burning infestation, and brutal finishing force. Use hard cuts, low angles, close tracking, and handheld intensity. Avoid excessive blur.
+
+Sound design:
+No dialogue. No subtitles. No BGM.
+Use only: heavy metallic impacts, armor scraping, hydraulic strain, servo movement, close-range collisions, short flamethrower ignition bursts, fire roaring, infected flesh sizzling, slime tearing, sparks, debris, and ruined-city ambience.
+At the final kill, the larva inside Character B must emit a high-pitched, agonized shriek from inside the torso as it burns.

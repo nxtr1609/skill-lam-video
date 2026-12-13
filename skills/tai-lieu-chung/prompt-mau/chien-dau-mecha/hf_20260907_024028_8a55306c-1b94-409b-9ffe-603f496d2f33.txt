@@ -1,0 +1,45 @@
+10-SECOND CINEMATIC INFECTED MECH ASSAULT
+
+<<<image_1>>> — Use this image as one of the human soldier appearance references. Preserve the realistic military sci-fi armor style, tactical gear, weapon design, and grounded battlefield look.
+
+<<<image_2>>> — Use this image as an additional human soldier appearance reference. Preserve the white armored combat suit style, helmet design, rifle profile, and elite military silhouette.
+
+<<<image_3>>> — Use this image as another human soldier appearance reference. Preserve the armored soldier look, helmet, tactical proportions, and weapon style.
+
+<<<image_4>>> — Use this image as another human soldier appearance reference. Preserve the darker armored soldier look, orange visor, and combat-ready silhouette.
+
+<<<image_5>>> — Use this image as Character A, the 10-meter bug-infested robot. Preserve its exact infected identity: bulky white mech frame corrupted by fungal and organic infestation, enlarged claw arms, parasite growths, exposed chest cavity, and the living organism embedded inside the torso.
+
+<<<image_6>>> — Use this image as the environment reference. Preserve the same devastated battlefield: a vast ruined military-industrial zone or spaceport district, shattered ground, collapsed structures, smoke columns, wreckage, distant destroyed city skyline, scattered fires, and cold gray war-torn light.
+
+Create a 10-second ultra-cinematic battlefield sequence. Total duration must be exactly 10.0 seconds.
+
+Core rule:
+The battle begins immediately at the first frame. At 0.0 seconds, the soldiers are already fighting for survival against the infested 10-meter robot.
+
+Tone:
+Desperate, brutal, chaotic, and tragic. The soldiers are clearly outmatched at close range. The infected robot is savage and overwhelming. The ending must shift from massacre to a last-second anti-armor kill.
+
+Timeline:
+
+0.0s–2.0s
+Start in the middle of the fight. Wide chaotic battlefield shot at ground level. Multiple soldiers are already firing rifles at the advancing infested mech, but their fire is ineffective. The robot crashes forward through debris and smoke, stomping directly into the formation. One soldier is crushed under its massive foot in a sudden brutal impact while other soldiers scatter in panic.
+
+2.0s–4.0s
+Hard cut to a close dynamic combat shot. The infected mech lashes out with one huge clawed arm, grabs a soldier at close range, lifts him violently into the air, and tears or slices him apart in a savage motion. Other nearby soldiers keep firing while falling back, but they are clearly being overwhelmed. Emphasize panic, muzzle flashes, debris, and the mech’s unstoppable weight.
+
+4.0s–6.0s
+Medium tracking shot. More soldiers are being driven back across the ruined ground. The mech keeps advancing through gunfire, smashing through cover and swiping at fleeing troops. In the background or off to the flank, two surviving soldiers move into position at a safer distance and quickly shoulder anti-armor rocket launchers. They brace themselves, aim carefully, and prepare one coordinated shot.
+
+6.0s–8.0s
+Tension build. Low-angle shot on the infested mech as it turns, chest exposed for a brief moment while it continues its attack. Cut to the two soldiers locking aim with their shoulder-fired rockets. Use a brief dramatic slow-motion beat only at the instant the rockets launch. The rockets streak across the battlefield and slam directly into the mech’s chest armor, punching through into the parasite-filled cavity inside.
+
+8.0s–10.0s
+Impact and kill. The internal organism inside the mech’s torso detonates violently from within. Fire, fragments, infected tissue, sparks, and smoke burst out through the chest cavity. The creature inside emits a horrifying shriek of pain as it is destroyed. The massive infested robot jerks, loses all strength, and drops heavily to its knees almost immediately after the internal explosion. End on the smoking kneeling mech collapsing into stillness while the two surviving soldiers remain at a distance with their launchers lowered.
+
+Visual style:
+Ultra-detailed realistic cinematic military sci-fi mixed with biomechanical horror. Emphasize scale difference between human soldiers and the 10-meter infected mech, desperate infantry resistance, battlefield chaos, smoke, sparks, muzzle flashes, rubble, and the horrifying infected torso interior. Action must be brutal and readable, with clear escalation toward the rocket kill.
+
+Sound design:
+No dialogue. No subtitles. No BGM.
+Use only: rifle fire, panicked footfalls, heavy mech footsteps, metallic impacts, debris collapse, infected mechanical roars, claw strikes, soldiers screaming, rocket launcher preparation clicks, rocket launch blasts, armor penetration, internal detonation, and one agonized shriek from the creature inside the mech as it dies.

@@ -1,0 +1,230 @@
+# 10-SECOND MECHA EXECUTION — POINT-BLANK FINISH
+
+## Asset Bindings
+
+**<<<image_1>>> — White Mecha**
+Same white high-mobility combat mecha from the previous sequence. Preserve its exact armor, cyan sensor, rifle, wing/thruster backpack, proportions, and accumulated battle damage. Its rear thruster is already critically damaged from the previous attack.
+
+**<<<image_2>>> — Black Mecha**
+Same black heavy combat mecha. Its **left arm remains completely missing**. Its remaining right arm controls the heavy Minigun. Preserve the previous damage to its upper torso/back.
+
+**<<<image_3>>> — Environment**
+Continue directly inside the same gigantic circular ruined residential megastructure. Broken apartment walls surround the arena, rubble covers the floor, dust remains suspended after <<<image_1>>>'s previous crash.
+
+**Continuation:** Begin immediately after <<<image_1>>> has crashed into the bottom of the structure.
+
+**Total duration: exactly 10.0 seconds.**
+
+### 0.0–1.3s — FORCING ITSELF BACK UP
+
+Start extremely low inside the thick dust cloud.
+
+Broken concrete slides from <<<image_1>>>'s back.
+
+The white mecha plants one hand against the fractured ground and **forces itself back onto its feet.**
+
+Its damaged backpack spits blue electrical arcs.
+
+Its legs shake from the previous impact.
+
+Close shot on the cyan visor flickering back to full brightness.
+
+Suddenly—
+
+**A MASSIVE SHADOW ERUPTS THROUGH THE DUST BEHIND IT.**
+
+### 1.3–2.5s — FULL-SPEED CHARGE
+
+Hard cut.
+
+<<<image_2>>> is already **charging directly toward <<<image_1>>> at full speed.**
+
+No hesitation.
+
+No firing.
+
+The black mecha lowers its center of gravity and drives forward like a battering ram, Minigun locked against its remaining right arm.
+
+Every footstep pulverizes rubble.
+
+**BOOM — BOOM — BOOM — BOOM.**
+
+Camera races backward directly in front of <<<image_2>>> as the distance collapses.
+
+<<<image_1>>> has only just finished standing—
+
+**too late.**
+
+### 2.5–3.4s — KICK
+
+Extreme-low side angle.
+
+<<<image_2>>> plants one foot—
+
+rotates its entire hip—
+
+and drives the other foot **straight into the center of <<<image_1>>>'s chest.**
+
+**MASSIVE IMPACT.**
+
+The white mecha is instantly launched backward.
+
+Its feet leave the ground.
+
+It crosses the ruined chamber—
+
+**AND SLAMS BACK-FIRST INTO THE APARTMENT WALL.**
+
+Concrete explodes around its body.
+
+The wall caves inward.
+
+The white mecha becomes partially embedded inside the shattered structure.
+
+### 3.4–4.5s — NO RECOVERY
+
+<<<image_1>>> tries to pull itself free.
+
+Its cyan visor snaps toward the approaching enemy.
+
+One arm begins to rise—
+
+<<<image_2>>> is already there.
+
+The black mecha charges through the settling debris and **violently drives its right weapon arm forward.**
+
+Close-up on the Minigun assembly rushing toward camera.
+
+### 4.5–5.8s — WEAPON-ARM IMPACT
+
+**SPEED RAMP INTO SLOW MOTION.**
+
+<<<image_2>>> drives the heavy front section of its right-hand Minigun directly into the center-left chest armor of <<<image_1>>>.
+
+**CRUNCH.**
+
+The impact crushes the outer armor inward.
+
+Layered chest plates buckle.
+
+Mechanical components collapse beneath the pressure.
+
+The white mecha is driven even deeper into the wall.
+
+Cracks race outward through the concrete behind it.
+
+Tiny fragments of armor and concrete float through the slow-motion frame.
+
+### 5.8–6.8s — PINNED
+
+Normal speed snaps back.
+
+<<<image_2>>> continues pushing forward with its entire body weight.
+
+Its right weapon arm remains **buried against the crushed chest section**, pinning <<<image_1>>> completely against the wall.
+
+The white mecha grabs at the weapon with both hands and struggles to push it away.
+
+Its damaged legs scrape uselessly against the rubble.
+
+The black mecha does not move back even a centimeter.
+
+### 6.8–7.8s — MINIGUN SPIN-UP
+
+**EXTREME CLOSE-UP.**
+
+The Minigun barrels are pressed point-blank against the destroyed chest armor.
+
+For one brief instant—
+
+everything stops.
+
+Then:
+
+**CLICK.**
+
+The barrel cluster begins rotating.
+
+Slowly at first.
+
+**WHIRRRRRRR—**
+
+Faster.
+
+Faster.
+
+The mechanical whine rises violently.
+
+Cut to <<<image_1>>>'s cyan visor.
+
+It flickers.
+
+Cut back to the spinning barrels.
+
+They reach maximum speed.
+
+### 7.8–8.7s — POINT-BLANK BURST
+
+**<<<image_2>>> FIRES.**
+
+A brutally short point-blank burst erupts directly into the already-crushed chest section.
+
+The camera stays extremely tight on the upper bodies.
+
+Bright muzzle flashes illuminate both machines.
+
+Sparks and shattered mechanical fragments burst from gaps in <<<image_1>>>'s torso armor.
+
+The wall behind it shakes violently from the impacts.
+
+Then—
+
+<<<image_1>>>'s cyan visor abruptly shuts off.
+
+### 8.7–10.0s — STRINGS CUT
+
+**Immediate silence except for falling debris and the Minigun winding down.**
+
+<<<image_2>>> stops firing.
+
+The barrels continue rotating—
+
+slower—
+
+slower—
+
+**WHIRRR...**
+
+<<<image_1>>>'s hands release their grip on the weapon.
+
+Its arms drop completely limp.
+
+Its head tilts forward.
+
+Its knees buckle.
+
+The entire machine suddenly loses every trace of resistance, hanging against the shattered wall **like a puppet whose strings have been cut.**
+
+<<<image_2>>> pulls the Minigun away.
+
+<<<image_1>>> immediately slides down the wall and collapses heavily into the rubble.
+
+No movement.
+
+No visor light.
+
+The Minigun barrels finally stop rotating.
+
+**Cut at exactly 10.0 seconds.**
+
+### Action Priority
+
+This is not a prolonged duel. <<<image_2>>> has finally caught the damaged <<<image_1>>> and **never gives it enough time to recover**:
+
+**WHITE STANDS → BLACK FULL-SPRINT CHARGE → CHEST KICK → WHITE SLAMS INTO WALL → BLACK IMMEDIATELY CLOSES DISTANCE → WEAPON ARM CRUSHES CHEST → PIN → MINIGUN SPIN-UP → SHORT POINT-BLANK BURST → WHITE GOES COMPLETELY LIMP.**
+
+The most important visual transition is the final change in <<<image_1>>>:
+
+**struggling violently → Minigun fires → visor dies → hands release → head drops → entire body becomes completely lifeless and limp.**
+
+No explosion of the white mecha. The ending should emphasize the sudden **mechanical shutdown** rather than a large fireball.

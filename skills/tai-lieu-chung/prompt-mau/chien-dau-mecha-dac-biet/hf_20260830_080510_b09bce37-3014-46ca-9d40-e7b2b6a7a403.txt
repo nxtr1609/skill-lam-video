@@ -1,0 +1,265 @@
+# 10-SECOND MECHA SNIPER AMBUSH — COUNTERATTACK
+
+## Asset Bindings
+
+**<<<image_1>>> — White Sniper Mecha: RAVEN-07**
+
+Strictly preserve RAVEN-07's exact design, white armor, cyan visor, long sniper rifle, missile pod, wing/thruster backpack, mechanical structure, and body proportions.
+
+**<<<image_2>>> — Black Patrol Mecha: GRIM BASTION**
+
+There are **three identical GRIM BASTION units** patrolling the city below. Strictly preserve their black/dark-gray armor, orange-red sensors, rifles, backpack thrusters, mechanical structure, and body proportions.
+
+**<<<image_3>>> — Environment**
+
+An enormous war-ravaged megacity with multiple layers of ruined architecture stacked vertically: collapsed bridges and elevated corridors, shattered concrete walls, exposed reinforcement steel, broken structures, drifting smoke, airborne dust, scattered debris, and small fires burning throughout the ruins.
+
+**<<<image_4>>> — Black Heavy Assault Mecha**
+
+A completely separate heavy black assault mecha equipped with a rotary cannon. This machine is **NOT one of the three <<<image_2>>> patrol units**. It is an independent enemy that suddenly smashes through the wall directly behind <<<image_1>>>.
+
+**Total duration: exactly 10.0 seconds.**
+
+---
+
+## 0.0–1.4s — SNIPER ABOVE THE PATROL
+
+Extreme-wide, high-angle establishing shot.
+
+**<<<image_1>>> is already concealed on an extremely high ruined structure**, crouched behind shattered concrete slabs and twisted reinforcement steel.
+
+Far below, **three <<<image_2>>> black patrol mecha** slowly move through the devastated streets.
+
+Clearly emphasize the enormous vertical distance separating the hidden sniper above from the three patrol units far below.
+
+Quick cut closer to <<<image_1>>>.
+
+The white sniper remains concealed behind the ruins, its long rifle stabilized against the broken structure and aimed steeply downward.
+
+Its cyan visor remains fixed on the targets below.
+
+---
+
+## 1.4–2.7s — FIRST KILL
+
+Hard cut directly into the sniper optic POV.
+
+The crosshair tracks one of the three **<<<image_2>>> patrol mecha** walking through the street far below.
+
+The rifle fires.
+
+**A brilliant concentrated projectile tears downward through the city.**
+
+Immediate cut to street level.
+
+The shot violently strikes the first black patrol mecha and destroys it.
+
+The remaining **two <<<image_2>>> units react instantly.**
+
+One dives behind a collapsed concrete barrier.
+
+The other sprints toward the wreckage of a ruined structure and disappears behind cover.
+
+Their urgent reaction clearly communicates that they realize a sniper is attacking them from somewhere high above.
+
+---
+
+## 2.7–4.0s — SECOND KILL
+
+Cut back to <<<image_1>>>.
+
+The white sniper calmly adjusts its position behind the elevated cover.
+
+The long rifle smoothly tracks sideways.
+
+Hard cut back into the sniper optic POV.
+
+One of the remaining **<<<image_2>>> patrol units** briefly exposes itself while attempting to move toward better cover.
+
+The crosshair immediately snaps onto the exposed target.
+
+**SECOND SHOT.**
+
+The projectile strikes the black patrol mecha.
+
+It violently collapses behind the rubble.
+
+**Only one <<<image_2>>> patrol mecha remains alive below.**
+
+The final surviving patrol unit stays completely hidden behind cover.
+
+---
+
+## 4.0–4.8s — SOMETHING BEHIND THE SNIPER
+
+Cut back to <<<image_1>>>.
+
+The white sniper is still facing downward, searching through its rifle optic for the **last surviving <<<image_2>>> patrol unit**.
+
+Suddenly—
+
+**THE WALL DIRECTLY BEHIND <<<image_1>>> EXPLODES INWARD.**
+
+A deafening structural impact.
+
+Massive chunks of concrete, exposed reinforcement bars, dust, and shattered fragments blast violently across the elevated sniper position.
+
+<<<image_1>>> is abruptly knocked out of its controlled sniper posture by the unexpected impact behind it.
+
+---
+
+## 4.8–6.3s — <<<image_4>>> SMASHES THROUGH
+
+Through the collapsing wall—
+
+**<<<image_4>>> SMASHES STRAIGHT THROUGH THE STRUCTURE.**
+
+The massive black heavy assault mecha has just charged directly through the reinforced wall and entered the sniper's elevated position.
+
+### HARD SPEED RAMP INTO SLOW MOTION.
+
+Extreme close-up.
+
+**Focus exclusively on <<<image_4>>>'s upper body.**
+
+Its enormous armored chest dominates the frame.
+
+The framing shifts across its shoulders.
+
+Then toward its head and glowing sensor.
+
+**Do not immediately reveal the entire machine.**
+
+Large chunks of shattered concrete are **still bouncing, tumbling, and sliding across its shoulder armor.**
+
+Fine clouds of dust remain wrapped around its chest, shoulders, and head.
+
+Bent reinforcement bars scrape violently across its armor as it pushes through.
+
+Smaller fragments of the destroyed wall remain suspended throughout the air around the machine.
+
+<<<image_4>>> continues forcing its massive body forward through the expanding debris cloud.
+
+The slow-motion presentation emphasizes its overwhelming weight, momentum, armor, and physical mass.
+
+---
+
+## 6.3–7.4s — ENGINES BEGIN TO ROAR
+
+Hard cut directly behind **<<<image_4>>>**.
+
+Tight mechanical close-up on its rear propulsion assemblies.
+
+The heavy machine lowers its center of gravity.
+
+Its armored legs brace against the fractured concrete.
+
+Heavy actuators compress under the load.
+
+**The rear engines begin spooling up.**
+
+Internal turbines accelerate faster and faster.
+
+**WHINE → ROAR.**
+
+Powerful exhaust erupts from the rear propulsion system.
+
+Dust, concrete fragments, and loose debris behind the machine are violently blasted away.
+
+The heavy black mecha is unmistakably preparing to **charge directly toward <<<image_1>>>.**
+
+---
+
+## 7.4–8.4s — WHITE SNIPER ABANDONS THE LAST TARGET
+
+Hard cut back to <<<image_1>>>.
+
+The final surviving **<<<image_2>>> patrol mecha far below is immediately abandoned as a target.**
+
+<<<image_1>>> pulls away from the rifle optic.
+
+Its cyan visor instantly snaps toward the deafening engine noise behind it.
+
+The white sniper rises out of its elevated firing posture and **rapidly pivots its entire body around.**
+
+Its feet scrape violently across broken concrete.
+
+The long sniper rifle swings around together with the rotation of its body.
+
+---
+
+## 8.4–10.0s — FACE THE NEW THREAT
+
+Dynamic low-angle close tracking shot.
+
+<<<image_1>>> completes the rapid turn.
+
+It immediately brings the long sniper rifle upward with both hands.
+
+The barrel swings directly toward **<<<image_4>>>**.
+
+Hard cut to a dramatic over-the-rifle composition.
+
+**<<<image_1>>> dominates the foreground while <<<image_4>>> stands directly ahead through the settling wall dust and falling debris.**
+
+The white mecha firmly shoulders the sniper rifle.
+
+Its cyan visor locks directly onto the newly arrived heavy assault machine.
+
+The rifle barrel aligns with **<<<image_4>>>'s upper torso.**
+
+At the same time, <<<image_4>>> remains braced in its charging stance.
+
+Its rear engines continue roaring at full power, violently disturbing the dust and debris around it.
+
+The two machines are now directly confronting each other at close range.
+
+**<<<image_1>>> DOES NOT FIRE.**
+
+**<<<image_4>>> DOES NOT ATTACK YET.**
+
+End at exactly **10.0 seconds** with the confrontation frozen at the instant before the next attack:
+
+**<<<image_1>>> has completely abandoned the surviving sniper target far below and is now aiming its long rifle directly at <<<image_4>>>, while <<<image_4>>>'s engines roar at full power, seconds before the heavy machine launches its charge.**
+
+---
+
+## CRITICAL CONTINUITY
+
+There are exactly **four black mecha involved in this sequence.**
+
+**3 × <<<image_2>>> GRIM BASTION patrol units are located far below the sniper:**
+
+* First <<<image_2>>> patrol unit → **destroyed by the first sniper shot.**
+* Second <<<image_2>>> patrol unit → **destroyed by the second sniper shot.**
+* Third <<<image_2>>> patrol unit → **survives and remains hidden behind cover far below.**
+
+Then:
+
+**1 × <<<image_4>>> heavy assault mecha independently smashes through the wall directly behind <<<image_1>>>.**
+
+**<<<image_4>>> is NOT the surviving <<<image_2>>> patrol mecha.**
+
+**<<<image_4>>> must never visually transform into, replace, or be confused with an <<<image_2>>> unit.**
+
+The final surviving <<<image_2>>> patrol unit remains alive and concealed somewhere far below throughout the final confrontation.
+
+<<<image_1>>> simply abandons that distant target because <<<image_4>>> has suddenly appeared as an immediate close-range threat directly behind it.
+
+### FINAL ACTION LOCK
+
+The ending must contain only this action sequence:
+
+**<<<image_1>>> turns around → raises the sniper rifle → shoulders the weapon → aims directly at <<<image_4>>>.**
+
+**No final shot.**
+
+**No muzzle flash.**
+
+**No projectile.**
+
+**No attack from <<<image_4>>> yet.**
+
+**No destruction of the final surviving <<<image_2>>> patrol unit.**
+
+The sequence ends at exactly **10.0 seconds**, immediately before <<<image_4>>> begins its charge.

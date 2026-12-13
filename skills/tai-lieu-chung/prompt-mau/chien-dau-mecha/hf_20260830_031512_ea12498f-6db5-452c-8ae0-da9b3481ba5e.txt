@@ -1,0 +1,240 @@
+# 10-SECOND LONG-RANGE MECHA ARTILLERY STRIKE
+
+## Asset Bindings
+
+* **<<<image_1>>>:** Heavy white siege-artillery mecha. Strictly preserve its exact weathered white armor, orange visor, massive industrial proportions, reinforced legs, stabilizing feet, exposed hydraulic machinery, left-side equipment/power module, and enormous vertically mounted **heavy mortar cannon**. The cannon must remain mechanically attached to the mecha and retain its huge caliber, recoil system, braces, pistons, power lines, and loading mechanisms.
+* **<<<image_2>>>:** Environment reference. Outskirts of an enormous devastated futuristic city: shattered military-industrial complexes, ruined runways, wrecked vehicles, craters, collapsed structures, distant destroyed skyline, scattered fires, heavy smoke columns and storm clouds.
+
+**Total duration: exactly 10.0 seconds.**
+
+## 0.0–1.7s — SIEGE UNIT ADVANCES
+
+Extreme-wide ground-level shot from the devastated outskirts.
+
+The ruined city dominates the distant horizon.
+
+**<<<image_1>>> walks slowly through the foreground toward a firing position.**
+
+Every enormous footfall compresses rubble and cracked pavement.
+
+The giant mortar cannon towers above its body, swaying subtly with each heavy step.
+
+Camera cuts closer.
+
+The mecha stops.
+
+Its orange visor locks toward the distant city.
+
+Mechanical locks disengage across its legs.
+
+It begins lowering its entire massive body.
+
+## 1.7–3.1s — BRACE FOR FIRING
+
+Low three-quarter close shot.
+
+<<<image_1>>> **drops heavily onto one knee.**
+
+**THOOM.**
+
+Dust bursts outward beneath the impact.
+
+It immediately plants one enormous hand firmly against the ground.
+
+Fingers spread.
+
+The arm locks rigid.
+
+Its rear leg shifts outward.
+
+Foot stabilizers dig into the broken terrain.
+
+Hydraulic pistons compress throughout the hips, knee, shoulder and spine.
+
+The entire machine transforms its posture into a **three-point firing brace: knee + foot + planted hand.**
+
+Above it, the enormous mortar begins moving.
+
+## 3.1–4.4s — TARGET CALCULATION / CANNON ALIGNMENT
+
+Aggressive low-angle camera looking upward along the gigantic mortar barrel.
+
+Heavy hydraulic actuators extend.
+
+**The cannon pivots into its calculated firing elevation.**
+
+Mechanical braces lock one after another:
+
+**CLANK — CLANK — CLANK.**
+
+Hard cut to extreme close-up of <<<image_1>>>’s orange sensor.
+
+Tiny mechanical adjustments.
+
+Hard cut to exposed targeting machinery and illuminated calculation indicators.
+
+The mortar changes elevation by only a few degrees.
+
+Final correction.
+
+**TARGET SOLUTION LOCKED.**
+
+The entire mecha becomes completely still.
+
+## 4.4–5.1s — FIRE
+
+Extreme-low side shot framing the entire braced machine and towering cannon.
+
+A deep mechanical ignition begins inside the mortar.
+
+**WHUMP—**
+
+**THE GIANT MORTAR FIRES.**
+
+A colossal orange-white muzzle flash erupts from the barrel.
+
+The entire cannon violently recoils downward through its hydraulic rails.
+
+<<<image_1>>>’s massive body is driven into the ground by the recoil.
+
+Its planted hand digs deeper.
+
+The knee slides several centimeters backward.
+
+Dust, stones and loose wreckage are blasted radially away from the firing position.
+
+The enormous shell rockets almost vertically into the stormy sky.
+
+## 5.1–6.4s — ARTILLERY ARC
+
+**HARD CUT TO EXTREME-WIDE SKY SHOT.**
+
+Camera tracks the single artillery shell.
+
+It climbs rapidly above the devastated landscape—
+
+slows near the apex—
+
+then rolls into a long ballistic arc.
+
+Far below, the ruined city stretches across the horizon.
+
+The shell begins accelerating downward.
+
+**FAST TELEPHOTO TRACKING SHOT.**
+
+The projectile screams through cloud and smoke layers toward the center of the city.
+
+No missile behavior.
+
+No powered steering.
+
+It follows a clear **ballistic artillery trajectory.**
+
+## 6.4–7.0s — IMPACT
+
+Ground-level telephoto shot deep inside the distant city.
+
+The shell drops almost vertically into the ruins.
+
+For one fraction of a second—
+
+**IMPACT.**
+
+A tiny concentrated flash appears between the buildings.
+
+Then—
+
+**THE CENTER OF THE CITY ERUPTS.**
+
+## 7.0–8.6s — CATASTROPHIC DETONATION
+
+Extreme-wide shot from outside the city.
+
+The initial flash expands **violently and impossibly fast** into an enormous orange-white fireball.
+
+The blast engulfs entire blocks.
+
+A gigantic pressure front races outward through the ruins.
+
+Buildings disappear behind incandescent fire, pulverized concrete and expanding dust.
+
+Secondary explosions ignite across the devastated industrial district.
+
+The fireball rises above the skyline while a dense wall of debris and smoke expands radially beneath it.
+
+The scale must feel terrifying:
+
+**the explosion is not destroying one building — it is swallowing a huge section of the city.**
+
+## 8.6–10.0s — SHOCKWAVE REACHES THE GUN
+
+**HARD CUT BACK BEHIND <<<image_1>>>.**
+
+Extreme-wide over-the-shoulder shot.
+
+<<<image_1>>> remains kneeling in exactly the same braced firing position.
+
+Far across the landscape, the enormous explosion towers over the city.
+
+For a brief moment the foreground is strangely calm.
+
+Then—
+
+**THE DELAYED SHOCKWAVE ARRIVES.**
+
+A visible wall of dust races across the wasteland toward camera.
+
+**WHOOOOOM.**
+
+It slams into <<<image_1>>>.
+
+Dust and loose debris explode past the machine.
+
+Cables whip violently.
+
+Smoke streams sideways.
+
+Small wreckage tumbles across the ground.
+
+The enormous mecha barely moves, still anchored by its planted hand, knee and stabilizing leg.
+
+Camera shakes violently under the pressure wave.
+
+Through the thick dust blowing past the lens, the distant city is disappearing beneath a gigantic expanding cloud of fire, smoke and pulverized debris.
+
+**Cut at exactly 10.0 seconds.**
+
+## Artillery & Scale Priority
+
+This sequence must strongly communicate **distance, preparation, recoil, ballistic travel, delayed destruction and delayed shockwave**.
+
+Do not make <<<image_1>>> casually fire while standing.
+
+Its enormous mortar requires the entire body to become a firing platform:
+
+**walk → stop → kneel → hand planted → stabilizers engage → hydraulics compress → calculate elevation → cannon locks → fire.**
+
+The mortar discharge must feel extraordinarily powerful. Recoil travels visibly through:
+
+**barrel → recoil rails → mounting structure → torso → hips → planted limbs → ground.**
+
+The shell must visibly travel in a **high ballistic arc**, not fly horizontally like a missile or laser.
+
+Most importantly, preserve physical distance in the ending:
+
+**flash first → city-scale explosion expands → short delay → shockwave/dust front reaches the artillery position.**
+
+## Sound Design
+
+**No BGM. No dialogue. No subtitles.**
+
+Heavy footsteps, hydraulic compression, servo motors, stabilizer locks, targeting machinery, metal braces locking, deep cannon ignition and enormous mortar discharge.
+
+During the shell's ballistic arc, rapidly reduce the cannon sound and emphasize high-altitude projectile whistle.
+
+At distant impact:
+
+**visual flash first → distant low-frequency detonation → growing rumble.**
+
+Then the final shockwave reaches <<<image_1>>> with an overwhelming **deep pressure BOOM**, followed by roaring wind, flying rubble, rattling armor and metallic vibration.

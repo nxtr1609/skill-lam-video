@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Video lofi pixel — xem thử và quay</title>
+<style>
+  html, body { margin: 0; background: #05060d; color: #c8cede; font: 15px system-ui, sans-serif; }
+  body { display: grid; justify-items: center; gap: 10px; padding: 12px; }
+  canvas { width: min(100%, 1280px); }
+  button { font: inherit; padding: 8px 18px; cursor: pointer; }
+</style>
+</head>
+<body>
+<canvas id="khung"></canvas>
+<div><button onclick="quayHet()">Quay một vòng</button> <span id="tin">Đang nạp ảnh…</span></div>
+<script src="cau_hinh.js"></script>
+<script src="canh.js"></script>
+</body>
+</html>

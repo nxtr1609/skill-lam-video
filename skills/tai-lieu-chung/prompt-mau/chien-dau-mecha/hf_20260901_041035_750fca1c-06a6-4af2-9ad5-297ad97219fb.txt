@@ -1,0 +1,196 @@
+# 10-SECOND CINEMATIC MECHA FLIGHT — STORM OVER THE RUINED CITY
+
+## Asset Bindings
+
+**<<<image_1>>> — High-Mobility White Mecha**
+Preserve the exact white/light-gray armor, cyan visor, humanoid proportions, large shoulder-mounted propulsion units, backpack thrusters, leg thrusters, rifle, and mechanical detailing.
+
+**<<<image_2>>> — Heavy Assault White Mecha**
+Preserve the exact dense white armor, cyan sensor, large wing-like propulsion assemblies, shoulder missile pod, long rifle, leg thrusters, and highly detailed mechanical structure.
+
+**Environment**
+A vast war-devastated futuristic city far below, partially burning beneath a dark overcast sky. Collapsed towers, shattered highways, smoke columns, distant fires, drifting ash, and enormous cloud layers stretching across the horizon.
+
+**Total duration: exactly 10.0 seconds.**
+
+## 0.0–1.5s — TWO MECHA ABOVE THE CITY
+
+Extreme-wide cinematic aerial shot.
+
+Both mecha are already flying at high speed beneath a massive ceiling of dark gray storm clouds.
+
+The ruined city spreads far below them, almost disappearing beneath smoke, fires, and atmospheric haze.
+
+<<<image_1>>> flies slightly ahead and lower.
+
+<<<image_2>>> follows several dozen meters behind and above.
+
+Their backpack and leg thrusters burn continuously as they cut through turbulent air.
+
+Camera approaches rapidly from behind.
+
+## 1.5–2.7s — MAIN THRUSTER CLOSE-UP
+
+Hard cut to an extreme close-up behind **<<<image_1>>>**.
+
+The frame is dominated by its large rear propulsion system.
+
+Mechanical vanes adjust.
+
+Vector nozzles rotate several degrees.
+
+Internal turbine components vibrate.
+
+Then—
+
+**the thrusters surge violently.**
+
+Bright exhaust expands behind the machine and heat distortion tears across the image.
+
+Camera stays only meters from the exhaust before sliding rapidly along the robot's back.
+
+## 2.7–3.8s — LEG THRUSTERS
+
+Camera drops toward the lower body.
+
+Extreme close-up tracking along **<<<image_1>>>'s legs and ankles**.
+
+Small maneuvering thrusters fire in rapid alternating bursts—
+
+**left → right → both simultaneously.**
+
+The robot performs a sharp bank through the clouds without losing speed.
+
+The devastated city rotates far below in the background.
+
+Armor plates and exposed mechanical joints visibly react to the change in direction.
+
+## 3.8–5.0s — WING / PROPULSION SYSTEM
+
+Hard cut to **<<<image_2>>>**.
+
+Close tracking shot moving along one enormous wing-like propulsion assembly.
+
+Do not treat it as a decorative wing.
+
+Show the mechanical purpose clearly:
+
+articulated mounting arms shift—
+
+armor sections separate slightly—
+
+small vector thrusters ignite—
+
+the entire propulsion unit changes angle while the robot turns.
+
+Camera races beneath the wing and reveals the second wing assembly opening into formation behind it.
+
+Cloud vapor streams violently around the machine.
+
+## 5.0–6.1s — WEAPON DETAIL
+
+Close-up traveling along **<<<image_2>>>'s long rifle** while it continues flying.
+
+Start near the rear receiver.
+
+Camera slides rapidly forward past exposed mechanical rails, power systems, barrel structure, and muzzle assembly.
+
+The robot tightens its grip.
+
+Weapon stabilization mechanisms subtly compensate for flight vibration.
+
+The ruined skyline flashes far below through gaps between the robot's arm and rifle.
+
+No firing.
+
+## 6.1–7.2s — MISSILE POD / ARMAMENT
+
+Whip cut upward.
+
+Extreme close-up on **<<<image_2>>>'s shoulder missile pod**.
+
+Individual missile tubes dominate the frame.
+
+Mechanical locks twitch under flight vibration.
+
+Camera performs a short aggressive orbit around the launcher and reveals the mecha's shoulder armor, head, and wing engines all operating together.
+
+The robot continues moving forward at high speed.
+
+## 7.2–8.2s — HEAD / SENSOR
+
+Hard cut to an extreme close-up of **<<<image_1>>>'s head** from a front three-quarter angle.
+
+The cyan visor glows intensely against the dark sky.
+
+Reflections of the devastated city and distant fires move across the sensor surface.
+
+The head turns slightly toward <<<image_2>>>.
+
+Camera passes extremely close beside the helmet while the clouds streak behind it.
+
+Cut immediately to <<<image_2>>>'s face.
+
+Its cyan sensor turns toward <<<image_1>>> in response.
+
+No dialogue.
+
+Only visual communication between the machines.
+
+## 8.2–9.2s — FORMATION ACCELERATION
+
+Dynamic side-wide shot.
+
+Both robots suddenly adjust into a tighter formation.
+
+Rear thrusters flare brighter.
+
+Leg and auxiliary thrusters pulse almost simultaneously.
+
+They accelerate forward together and burst through a dense layer of dark cloud.
+
+The cloud violently separates around their bodies, creating long turbulent vapor trails behind them.
+
+Camera struggles to keep pace beside the formation.
+
+## 9.2–10.0s — FINAL REVEAL
+
+Extreme-wide rear shot.
+
+The two mecha rocket away toward the horizon beneath the enormous storm ceiling.
+
+Their propulsion lights become smaller against the huge sky.
+
+Far below, the devastated city burns across an immense area, smoke columns rising into the clouds.
+
+Camera slowly pulls farther backward as the robots continue accelerating away.
+
+Final image:
+
+**two small high-speed mechanical silhouettes above an enormous ruined city, their thrusters glowing against the dark storm.**
+
+**CUT — EXACTLY 10.0 SECONDS.**
+
+## Camera / Visual Direction
+
+The sequence is primarily a **mechanical showcase in flight**, not a combat scene.
+
+Prioritize cinematic close-ups of:
+
+**main backpack thrusters → leg maneuvering thrusters → wing propulsion mechanisms → rifle → missile pod → head and cyan sensors.**
+
+Every close-up must happen while the robots are still moving through the air. They must never appear to stop or hover for presentation.
+
+Use extreme close tracking, fast side passes, rear pursuit, low-underbody shots, brief orbits, aggressive hard cuts, and one large-scale opening and ending shot.
+
+Thrusters should visibly react to every change in direction. Wing-like structures must behave as propulsion equipment rather than decorative wings.
+
+Keep the robots mechanically heavy but extremely powerful in flight. Avoid excessive motion blur so the armor, weapons, propulsion systems, and sensor details remain clearly readable.
+
+## Sound Design
+
+**No BGM. No dialogue. No subtitles.**
+
+Deep continuous main-engine roar, sharp auxiliary thruster bursts, mechanical servo movement, hydraulic articulation, vibrating armor panels, turbine whine, rushing high-altitude wind, distant thunder, and faint explosions from the devastated city below.
+
+During close-up shots, emphasize the specific mechanism being shown: turbine acceleration for the main engines, short pressure bursts for maneuvering thrusters, servo locks for wing units, and subtle stabilization machinery inside the weapons.

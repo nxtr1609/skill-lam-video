@@ -1,0 +1,4 @@
+# Giữ nguyên nội dung file chữ trên mọi máy; script sh luôn xuống dòng kiểu Unix để chạy được.
+* text=auto
+*.sh text eol=lf
+*.png binary

@@ -1,0 +1,228 @@
+# 10-SECOND SWARM HOLDOUT — IRON TEMPEST
+
+## Asset Bindings
+
+**<<<image_1>>> — IRON TEMPEST**
+Giant heavy combat robot. Strictly preserve its massive off-white armor, orange visor, extremely bulky shoulders and torso, exposed mechanics, heavy legs, backpack assembly and enormous handheld rotary minigun. It fights with overwhelming physical strength and weight.
+
+**<<<image_2>>> — Insect Swarm**
+Use this creature design as the strict identity for a **large swarm of giant insect monsters**. Preserve the dark blue-purple chitin, luminous violet-blue wings, multiple legs, mandibles and predatory insect anatomy. They attack by flying, crawling, leaping and biting.
+
+**<<<image_3>>> — Environment**
+Strict environmental reference: enormous war-devastated military-industrial city, shattered runways, destroyed structures, wreckage, craters, smoke and distant ruined skyline.
+
+**Total duration: exactly 10.0 seconds.**
+
+### 0.0–1.5s — THE SWARM HITS
+
+Start with an **extreme-wide aerial dive** over the devastated city.
+
+Hundreds of giant insects pour through the ruins — some sprinting across the ground, others diving through the sky.
+
+Camera dives rapidly toward **IRON TEMPEST standing alone in the middle of the shattered roadway.**
+
+It plants both feet.
+
+**THE MINIGUN IMMEDIATELY SPINS TO MAXIMUM RPM.**
+
+Extreme close-up of the rotating barrel cluster—
+
+**BRRRRRRRRRRRRRRT!**
+
+Continuous muzzle flashes become almost a solid cone of fire.
+
+Camera violently tracks alongside the stream of rounds as it tears directly into the charging swarm.
+
+Multiple insects are knocked from the air and smashed backward across the ruins.
+
+### 1.5–3.0s — BARRELS GLOW RED
+
+Fast alternating shots:
+
+**Low angle beside the minigun.**
+
+**Over-the-shoulder firing shot.**
+
+**Extreme close-up on the rotating barrels.**
+
+IRON TEMPEST continuously sweeps the minigun from distant ground targets to flying attackers.
+
+The weapon **never stops firing.**
+
+Spent casings pour downward like metallic rain.
+
+The barrels rapidly heat—
+
+dark metal becomes dull red—
+
+then **BRIGHT ORANGE-RED from sustained fire.**
+
+Heat distortion violently ripples around the muzzle.
+
+A flying insect dives directly toward the robot.
+
+IRON TEMPEST snaps the minigun upward—
+
+**BRRRRRT!**
+
+The creature is blasted backward in midair.
+
+But dozens more immediately surge through the smoke behind it.
+
+### 3.0–4.5s — THEY BREAK THROUGH
+
+The swarm overwhelms the firing corridor.
+
+Three insects leap onto IRON TEMPEST simultaneously.
+
+**EXTREME CLOSE-UP:**
+
+Huge mandibles clamp around its shoulder armor.
+
+The creature bites down—
+
+**CRUNCH!**
+
+Heavy steel armor buckles, cracks and is **ripped away like cardboard**, exposing mechanical structure underneath.
+
+Another creature bites into its forearm.
+
+IRON TEMPEST violently swings the entire minigun sideways like a massive club—
+
+**WHAM!**
+
+The gun body smashes one insect off its torso and launches it through wreckage.
+
+The robot grabs the creature biting its arm with its free hand.
+
+### 4.5–6.0s — CRUSH
+
+**Close-up from below the robot's fist.**
+
+IRON TEMPEST locks its enormous fingers around the insect's armored torso.
+
+The creature thrashes wildly.
+
+The robot's fingers tighten.
+
+Chitin begins cracking.
+
+**IRON TEMPEST CRUSHES IT IN ONE HAND.**
+
+It immediately hurls the broken creature into two others charging from the side.
+
+Another insect leaps directly toward its face.
+
+**BRIEF SLOW MOTION.**
+
+Mandibles spread wide.
+
+Camera almost enters the creature's jaws as it flies toward the orange visor.
+
+IRON TEMPEST suddenly ducks—
+
+the insect passes centimeters above its head.
+
+**FULL SPEED.**
+
+The robot rises with a brutal uppercut.
+
+**BOOM!**
+
+The insect is launched vertically into the air.
+
+### 6.0–7.5s — STOMP AND FIRE
+
+IRON TEMPEST sees another creature crawling beneath its legs.
+
+Extreme-low ground camera.
+
+The insect races directly toward camera—
+
+**THE ROBOT'S MASSIVE FOOT SLAMS DOWN INTO FRAME.**
+
+**CRASH!**
+
+The creature is crushed beneath several tons of armored machinery.
+
+The impact fractures the pavement outward.
+
+Without even looking down, IRON TEMPEST raises the minigun again.
+
+The barrels are now **glowing almost white-hot orange-red.**
+
+The motor screams.
+
+**BRRRRRRRRRRRRRRRRRRT!**
+
+Camera rotates aggressively around the robot while it fires a full 180-degree sweep through the surrounding swarm.
+
+Insects fall from buildings.
+
+Others crash from the sky.
+
+More keep coming.
+
+### 7.5–8.8s — POINT-BLANK CHAOS
+
+No breathing room.
+
+One monster slams into IRON TEMPEST'S back.
+
+Another clamps onto its damaged shoulder.
+
+A third charges from directly ahead.
+
+IRON TEMPEST **punches the first creature off its body**, grabs the second by a leg and violently swings it into the third.
+
+Both crash through a concrete barrier.
+
+The robot immediately stomps another crawling insect—
+
+then jams the minigun almost point-blank toward the next attacker.
+
+**BRRRRRRT!**
+
+Massive muzzle flash fills the frame.
+
+Camera shakes violently from the firing impulse.
+
+### 8.8–10.0s — THE SWARM NEVER ENDS
+
+Sudden extreme-wide pullback.
+
+IRON TEMPEST stands in the middle of a devastated intersection surrounded by fallen insects, shattered chitin and burning wreckage.
+
+Its shoulder armor is partially torn open.
+
+Its body is covered in scratches and bite damage.
+
+The minigun barrels are **glowing incandescent red-orange**, radiating visible heat distortion.
+
+But beyond it—
+
+**the streets, rooftops and sky are filling with even more insects.**
+
+Hundreds pour through the ruined city.
+
+IRON TEMPEST turns toward the new wave.
+
+The rotary cannon spins even faster.
+
+Camera rushes from extreme-wide directly toward the glowing barrels—
+
+**BRRRRRRRRRRRRRRRRRRRRRRT!**
+
+A colossal muzzle flash consumes the frame.
+
+**HARD CUT — EXACTLY 10.0 SECONDS.**
+
+### Combat / Camera Direction
+
+Extremely aggressive, desperate last-stand combat. **IRON TEMPEST must constantly transition between ranged fire and brutal close combat:** shoot distant swarm → redirect upward at flying insects → get overwhelmed → punch → grab → crush → stomp → immediately return to firing.
+
+Make the **minigun a major visual character**: visible barrel acceleration, sustained rotation, enormous recoil, constant muzzle flash, cascading shell casings, smoke, progressive heating from black metal → dark red → bright orange-red, visible heat distortion.
+
+Camera language must feel expensive and cinematic: **extreme-wide aerial establishment → high-speed dive → low-angle tracking → weapon macro close-ups → violent shoulder-level handheld → insect POV charge → brief dramatic slow-motion dodge → ground-level stomp shot → fast orbit during suppressive fire → enormous final pullback.**
+
+Impacts must communicate gigantic mass through **violent camera shake, pavement deformation, armor fragments, collapsing concrete, dust pressure waves and heavy mechanical recoil.** No posing, no idle moments, no clean turn-based attacks, no prolonged slow motion. The robot is fighting multiple threats at the same time and is being progressively overwhelmed.

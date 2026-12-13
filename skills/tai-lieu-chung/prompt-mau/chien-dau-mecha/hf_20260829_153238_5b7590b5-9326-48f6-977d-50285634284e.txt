@@ -1,0 +1,199 @@
+10-SECOND LONG-RANGE MECHA SNIPER STRIKE
+Asset Bindings
+<<<image_1>>>: White high-mobility sniper mecha. Preserve its exact white armor, cyan sensor, large wing/thruster assemblies, shoulder missile pod, proportions, mechanical construction, and extremely long precision rifle. It is positioned far away on the upper structure of a ruined building, concealed from the enemy.
+<<<image_2>>>: Black B-S16 MORTAR BASTION. Preserve its enormous dark heavy armor, massive proportions, orange sensor, mechanical loading system, and gigantic back-mounted mortar.
+<<<image_3>>>: Environment reference. Enormous devastated battlefield surrounding a destroyed city: cratered terrain, ruined structures, wrecked military vehicles, smoke columns, scattered fires, distant shattered skyline and heavy clouds.
+
+Total duration: exactly 10.0 seconds.
+
+0.0–1.6s — HIDDEN SNIPER
+
+Extreme-wide establishing shot from outside a shattered high-rise.
+
+<<<image_1>>> is crouched almost motionless on the broken upper edge of the building, partially concealed behind collapsed concrete and exposed steel.
+
+Its enormous sniper rifle rests firmly against the ruined structure.
+
+Far below and several kilometers away, the devastated battlefield stretches toward the horizon.
+
+Camera rapidly pushes toward the white mecha—
+
+HARD CUT.
+
+Extreme close-up of its cyan sensor and rifle optic.
+
+The head makes one tiny precision adjustment.
+
+The rifle follows.
+
+1.6–3.5s — SNIPER SCOPE POV / TARGET ACQUIRED
+
+Hard cut directly into the sniper scope POV.
+
+The circular magnified optical view searches across the distant battlefield and immediately locks onto <<<image_2>>>.
+
+The enormous black mortar mecha is positioned among ruined fortifications and large stacks of artillery ammunition.
+
+Through the scope, <<<image_2>>> performs a heavy mechanical reload:
+
+its loading mechanism grabs a massive artillery shell—
+
+SLAMS IT INTO THE MORTAR.
+
+The mortar assembly locks.
+
+<<<image_2>>> braces its entire enormous body.
+
+BOOM.
+
+The gigantic mortar fires.
+
+The barrel recoils violently.
+
+A huge muzzle blast, smoke pressure and dust burst outward while the shell rockets toward the distant ruined city.
+
+The sniper reticle remains perfectly centered on <<<image_2>>>.
+
+3.5–5.6s — RAIL-LASER CHARGE
+
+HARD CUT.
+
+Extreme-low-angle close shot looking upward along <<<image_1>>>’s enormous sniper rifle.
+
+The rifle dominates the foreground.
+
+<<<image_1>>> remains crouched behind it, completely stable.
+
+A faint white-blue electrical arc appears near the rifle’s rear power assembly.
+
+Then another.
+
+Then energy violently races forward through the entire weapon.
+
+Electrical streams crawl along exposed rails and mechanical channels.
+
+Capacitors illuminate sequentially—
+
+REAR → MIDSECTION → BARREL → MUZZLE.
+
+The weapon begins vibrating under the rapidly increasing energy load.
+
+The cyan sensor narrows.
+
+The surrounding sound suddenly drops away.
+
+For a fraction of a second—
+
+absolute stillness.
+
+5.6–6.5s — FIRE
+
+<<<image_1>>> pulls the trigger.
+
+A BLINDING WHITE LASER/RAIL BEAM ERUPTS FROM THE RIFLE.
+
+Not a small projectile.
+
+A massive, razor-straight white energy lance tears across the entire battlefield almost instantaneously.
+
+The shot produces an enormous electrical crack and violent recoil through the rifle and <<<image_1>>>’s upper body.
+
+Camera violently whip-pans with the beam—
+
+crossing kilometers of ruined terrain in a fraction of a second.
+
+6.5–8.2s — THROUGH THE TARGET
+
+HARD CUT TO <<<image_2>>>.
+
+Low close-medium angle.
+
+The white beam arrives almost instantly.
+
+IT PUNCHES STRAIGHT THROUGH <<<image_2>>>’S TORSO.
+
+Front armor erupts inward.
+
+The beam bursts through the back, leaving a glowing white-hot penetration channel through the entire machine.
+
+But it does not stop.
+
+The same beam continues directly into the stacked artillery ammunition immediately behind <<<image_2>>>.
+
+For a split second, nothing happens.
+
+<<<image_2>>>’s orange sensor flickers.
+
+Its enormous body begins falling backward—
+
+Then the ammunition ignites.
+
+8.2–9.0s — CATASTROPHIC AMMUNITION DETONATION
+
+THE ENTIRE AMMUNITION STOCKPILE DETONATES.
+
+A violent chain reaction erupts directly behind the falling black mecha.
+
+One explosion becomes five—
+
+then dozens.
+
+Artillery shells cook off simultaneously.
+
+A gigantic orange-white fireball consumes <<<image_2>>>.
+
+The shockwave tears through nearby wreckage, throws armor fragments and ammunition containers outward, and sends a towering column of fire, black smoke and debris into the sky.
+
+The already-disabled <<<image_2>>> disappears completely inside the blast.
+
+9.0–10.0s — DISTANT CONFIRMATION
+
+HARD CUT TO FAR BEHIND <<<image_1>>>’S SHOULDER.
+
+Extreme-wide over-the-shoulder shot.
+
+The white sniper mecha remains crouched high on the ruined building.
+
+Its enormous rifle is still pointed toward the horizon.
+
+Thin electrical arcs fade along the barrel.
+
+Far, far away across the gigantic devastated landscape, the explosion is now only a tiny orange-white flash beneath the distant smoke columns.
+
+The scale difference must be extreme.
+
+<<<image_1>>> does not celebrate.
+
+It simply remains perfectly still, watching the tiny distant fireball through the rifle optic.
+
+Cut at exactly 10.0 seconds.
+
+Visual Style
+
+Realistic cinematic military science fiction.
+
+The sequence must emphasize extreme engagement distance and scale: the sniper and target are separated by several kilometers. <<<image_2>>> must appear genuinely distant and magnified only through the sniper optic.
+
+Strong contrast in rhythm:
+
+concealment → observation → enemy mortar firing → weapon charge → instantaneous precision shot → penetration → delayed ammunition-chain explosion → distant confirmation.
+
+The white beam must travel in a perfectly straight line and penetrate <<<image_2>>> before striking the ammunition behind it. Do not make the ammunition explode before the target is visibly hit.
+
+Use aggressive cinematic cuts rather than excessive camera movement: extreme-wide establishing shot, sensor close-up, scope POV, extreme-low rifle close-up, beam tracking, target impact, catastrophic explosion, extreme-wide over-shoulder finale.
+
+Keep all mechanical motion heavy and physically convincing.
+
+Sound Design
+
+No BGM. No dialogue. No subtitles.
+
+Distant battlefield ambience, wind through ruined structures, heavy mortar loading machinery, shell locking mechanisms, massive distant mortar discharge, subtle sniper servos, electrical charging, capacitor whine and rifle structure vibrating under energy buildup.
+
+Immediately before <<<image_1>>> fires, suppress almost all ambient sound.
+
+Then:
+
+violent electrical CRACK → enormous rifle discharge → brief distant delay → armor penetration → ammunition cook-off → massive chained detonation.
+
+For the final over-the-shoulder shot, the explosion is several kilometers away, so its enormous flash is seen first; the distant low-frequency rumble reaches the sniper position afterward as the scene ends.

@@ -1,0 +1,206 @@
+# 10-SECOND MECHA COMBAT — PARASITE REVEAL
+
+## Asset Bindings
+
+**<<<image_1>>> — TITAN WARDEN**
+Primary combat robot. Strictly preserve the massive off-white armor, cyan visor, bulky proportions, heavy mechanical construction, backpack and enormous Siege Rifle. The rifle remains its primary weapon throughout the fight and has an integrated emergency flamethrower mode.
+
+**<<<image_2>>> — INFESTED MECHA**
+Hostile parasite-controlled robot. Preserve the dark damaged military armor, exposed machinery, orange sensors and extreme biological infestation: fungal tissue, fleshy tendrils, web-like organic growth and the huge pale larval parasite living inside the destroyed chest cavity. Even catastrophic mechanical damage does not immediately stop it because the parasite is controlling the body.
+
+**<<<image_3>>> — FUNGAL ENVIRONMENT**
+Battle takes place inside this vast alien fungal swamp: colossal mushroom-tree trunks, shallow dark water, enormous roots, hanging organic growth, heavy mist and muddy terrain.
+
+**Total duration: exactly 10.0 seconds.**
+
+### 0.0–1.0s — AMBUSH
+
+TITAN WARDEN advances cautiously through shallow swamp water with its Siege Rifle ready.
+
+**BOOM!**
+
+A powerful shot suddenly strikes its shoulder armor from off-screen.
+
+Armor fragments explode outward and the enormous impact violently twists its upper body.
+
+Camera whip-pans toward the attacker—
+
+the INFESTED MECHA is already **sprinting directly toward TITAN WARDEN through the swamp**, splashing enormous sheets of muddy water outward.
+
+### 1.0–2.5s — RETURN FIRE
+
+TITAN WARDEN immediately pivots and opens fire.
+
+**BOOM—BOOM—BOOM!**
+
+Heavy rifle rounds tear through giant fungal trunks and explode around the charging enemy.
+
+The INFESTED MECHA **never stops advancing.**
+
+It violently jukes left—
+
+then right—
+
+then suddenly changes direction again while sprinting, narrowly avoiding successive shots.
+
+Low tracking camera races backward directly in front of it while explosions erupt behind.
+
+TITAN WARDEN adjusts its aim and fires again.
+
+**DIRECT HIT TO THE HEAD.**
+
+### 2.5–3.3s — HEAD DESTROYED
+
+Brief dramatic slow motion.
+
+The round smashes through the INFESTED MECHA'S head.
+
+**The entire armored head is blown away from the neck assembly**, fragments and mechanical components spinning through the air.
+
+But the headless body **does not fall.**
+
+Its legs keep sprinting.
+
+Organic tendrils inside the exposed neck violently twitch.
+
+Camera pushes close toward the empty neck—
+
+then rack-focuses onto TITAN WARDEN behind it.
+
+The headless machine is still charging straight toward him.
+
+### 3.3–4.5s — COLLISION
+
+Return instantly to full speed.
+
+The INFESTED MECHA crashes shoulder-first into TITAN WARDEN.
+
+**THOOM!**
+
+Both gigantic machines smash through a fungal trunk and tumble through shallow water.
+
+Aggressive close-range handheld camera.
+
+The headless infected robot swings wildly.
+
+TITAN WARDEN blocks with the Siege Rifle—
+
+**CLANG!**
+
+Counters with a brutal elbow to the torso—
+
+grabs the infected arm—
+
+twists—
+
+and drives a knee directly into its abdomen.
+
+No pause between movements.
+
+### 4.5–5.8s — WARDEN OVERPOWERS IT
+
+The INFESTED MECHA attempts another strike.
+
+TITAN WARDEN slips inside the attack, shoulder-checks it backward, hooks one leg and **violently drives the infected machine into the ground.**
+
+**CRASH!**
+
+Mud, water and fungal debris explode around them.
+
+TITAN WARDEN immediately mounts the fallen machine and pins it beneath one knee.
+
+The infected robot continues thrashing despite having **no head.**
+
+Organic tendrils crawl from damaged armor seams.
+
+### 5.8–7.0s — OPEN THE CHEST
+
+Camera moves extremely close.
+
+TITAN WARDEN grabs the infected robot's chest armor with its **LEFT HAND.**
+
+Mechanical fingers dig underneath the damaged plate.
+
+It pulls—
+
+metal bends—
+
+bolts snap—
+
+**RRRIP!**
+
+TITAN WARDEN violently **tears the entire chest armor plate away.**
+
+Camera follows the plate being thrown aside, then instantly pushes into the newly exposed cavity.
+
+Inside is not a cockpit.
+
+The interior is packed with **wet fungal membranes, fleshy tendrils and a huge pale segmented parasitic larva embedded deep inside the torso**, connected directly into the host machine by pulsating biological fibers.
+
+The larva suddenly contracts and writhes.
+
+### 7.0–8.0s — REALIZATION
+
+Extreme close-up of TITAN WARDEN'S cyan visor.
+
+Then—
+
+**parasite POV looking upward from inside the chest cavity.**
+
+TITAN WARDEN towers overhead.
+
+The infected body beneath it begins violently convulsing.
+
+The larva screeches.
+
+TITAN WARDEN immediately raises the massive Siege Rifle and rotates it vertically downward.
+
+### 8.0–9.0s — EXECUTION
+
+TITAN WARDEN **violently drives the muzzle deep into the exposed chest cavity.**
+
+The barrel pushes through fungal membranes until it is directly beside the parasite.
+
+The larva thrashes desperately around the weapon.
+
+Extreme close-up:
+
+a mechanical selector on the Siege Rifle snaps into—
+
+**FLAMETHROWER MODE.**
+
+Ignition.
+
+### 9.0–10.0s — PURGE
+
+**FWHOOOOOOOOSH!**
+
+A concentrated torrent of fire erupts directly inside the torso.
+
+The entire chest cavity instantly becomes an orange furnace.
+
+Fire races through fungal membranes and parasitic growth inside the machine while the trapped creature releases a **horrifying inhuman screech.**
+
+The headless INFESTED MECHA convulses violently beneath TITAN WARDEN—
+
+then suddenly becomes completely motionless.
+
+Final low-angle shot behind TITAN WARDEN:
+
+the victorious white robot remains kneeling over the destroyed infected machine, one hand pinning it down while the Siege Rifle continues burning the interior.
+
+Orange flames illuminate TITAN WARDEN'S damaged white armor against the enormous dark fungal forest.
+
+Smoke rises around both machines.
+
+**HARD CUT — EXACTLY 10.0 SECONDS.**
+
+### Combat / Camera Direction
+
+Make the entire encounter **fast, brutal and physically heavy**. The infected robot behaves unnaturally: destroying its head must **not slow it down at all**, immediately revealing that something other than the original machine is controlling the body.
+
+Emphasize three visual surprises: **the head is destroyed but the body keeps sprinting → TITAN WARDEN tears open the chest → the enormous living larva is revealed inside.**
+
+Use aggressive cinematic camera grammar: distant ambush shot → violent whip-pan → low frontal pursuit → projectile tracking → brief slow-motion head destruction → instant full-speed collision → tight handheld melee → ground-impact camera → macro mechanical close-ups during chest armor removal → disturbing interior cavity close-up → parasite POV → extreme-low execution angle.
+
+Keep TITAN WARDEN dominant once close combat begins. Every strike must visibly transfer enormous mass through armor deformation, water displacement, broken fungal trunks, mud impacts and camera vibration. No idle posing and no extended pauses.

@@ -1,0 +1,42 @@
+10-SECOND CINEMATIC MECHA DUEL VIDEO PROMPT
+
+<<<image_1>>> — Use this image as Character A. Preserve its exact identity, heavy white armor, bulky rounded shoulder structure, orange internal glow details, clawed hands, large firearm, brutal close-combat silhouette, and heavy mechanical proportions.
+
+<<<image_2>>> — Use this image as Character B. Preserve its exact identity, white-gray armor, shield-like wing units, backpack thrusters, rifle, forearm blade / shield weapon, agile assault silhouette, and balanced humanoid proportions.
+
+<<<image_3>>> — Use this image as the environment reference. Preserve the same war-destroyed city / industrial ruin atmosphere: collapsed elevated structures, shattered buildings, broken steel frameworks, scattered debris, smoke, small fires, wet reflective ground, and cold gray light.
+
+Create a 10-second ultra-cinematic mecha battle. Total duration must be exactly 10.0 seconds.
+
+Core rule:
+The battle must begin immediately at the first frame. Do not waste time on a long approach or charge-in. At 0.0 seconds, both mecha are already in close-range combat distance and already exchanging attacks.
+
+Combat tone:
+Fast, brutal, highly physical, readable, and dramatic. The fight must include close-range gunfire, dodging, ducking, body rotation, footwork, sidesteps, slipping past attacks, moving behind the opponent, hand and arm interaction, and aggressive counterattacks. Keep the choreography dense but readable.
+
+Slow motion rule:
+Use slow motion only for an extreme near-miss dodge or for the decisive finishing blow. Do not use slow motion anywhere else.
+
+Timeline:
+
+0.0s–2.0s
+Start immediately in mid-fight. Close dynamic medium shot. Character B is already attacking with a fast forearm blade slash while firing a short rifle burst at near point-blank range. Character A twists its upper body, ducks low under the blade, shifts one foot back through the wet rubble, and narrowly avoids the burst. Character A immediately counters with a brutal short-range strike from its weapon arm, forcing Character B to pivot away. Sparks, water spray, and debris burst from the impact zone.
+
+2.0s–4.0s
+Hard cut to a low side tracking shot. Character B uses thrusters to sidestep and circle, trying to move around Character A’s flank. Character A turns with heavy but fast footwork, blocking with one forearm while shoving with the other. Character B slips past the block, briefly gets behind Character A, and slashes toward its back. Character A drops its shoulder, rotates hard, and elbows backward while dragging one foot across the wet ground to regain angle. Both machines stay extremely close and constantly moving.
+
+4.0s–6.0s
+Close handheld shot. Character A grabs at Character B’s weapon arm with one clawed hand while firing a short burst at near-zero distance with the other. Character B jerks sideways, pulls free, ducks under the muzzle line, and drives low around Character A’s side. Use a brief slow-motion beat only as Character B performs an extreme near-miss dodge under the gunfire by just centimeters, then snap instantly back to full speed. Character B rises from the slip with a fast counter slash across Character A’s armor, throwing sparks.
+
+6.0s–8.0s
+Dynamic low-angle close-medium shot. Character A answers with overwhelming close-range pressure. It steps in aggressively, jams Character B’s weapon line with one arm, batters aside the blade arm, and uses its heavier frame to force Character B backward through wreckage. Character B tries to evade with sharp footwork and a backward sidestep, but Character A keeps tracking, cutting off the escape path. Include visible leg movement, torso turning, arm trapping, and a brief close-range exchange of blows and partial blocks.
+
+8.0s–10.0s
+Final decisive exchange. Character B attempts one last desperate attack, trying to slip to the side and strike again. Character A reads the move, catches the opening, and executes a savage finishing counter at point-blank range into Character B’s torso. Use a short dramatic slow-motion moment only at the instant of the decisive hit, emphasizing armor rupture, sparks, metal fragments, and the force of the blow. Then return immediately to full speed as Character B is violently thrown across the ruined wet street, crashing through debris and sliding to a stop. End on Character A standing in the shattered battlefield, smoke and small fires behind it, while Character B lies defeated nearby.
+
+Visual style:
+Ultra-detailed realistic cinematic military sci-fi. Emphasize close-range brutality, fast readable choreography, strong mechanical weight, aggressive footwork, body rotation, arm control, near-miss dodges, sparks, debris, wet reflections, and war-destroyed city atmosphere. Use hard cuts, low angles, close tracking, and handheld energy. Avoid excessive motion blur. Keep both mecha sharp and readable.
+
+Sound design:
+No dialogue. No subtitles. No BGM.
+Use only: heavy metallic impacts, armor scraping, servo motors, hydraulic strain, short rifle bursts, close-range weapon fire, thruster bursts, foot impacts on wet ground, debris collapse, sparks, and distant ruined-city fire ambience.

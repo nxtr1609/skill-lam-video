@@ -1,0 +1,164 @@
+10-SECOND EXTREME CLOSE-QUARTERS MECHA DUEL
+
+Asset Bindings
+
+<<<image_1>>>: White STEEL REAVER heavy industrial assault mecha. Preserve its exact off-white damaged armor, compact cyan visor, muscular mechanical proportions, backpack power system, flexible power hose, and enormous two-handed chainsaw weapon with glowing cyan cutting teeth.
+
+<<<image_2>>>: Black super-heavy armored breaker mecha. Preserve its exact massive dark gunmetal armor, red visor, huge shoulder/back arc structures, left-arm heavy shield, and enormous red-glowing cleaver weapon.
+
+Do not redesign, exchange, merge, or duplicate their weapons or armor.
+
+Total duration: exactly 10.0 seconds.
+
+0.0–2.4s — VIOLENT OPENING
+
+Low close-medium handheld tracking shot.
+
+Both mecha are already fighting at extremely close range.
+
+The black mecha violently swings its enormous red cleaver horizontally toward the white mecha's head.
+
+At the absolute last instant, the white mecha ducks underneath it.
+
+The glowing red blade passes only centimeters above the white helmet.
+
+HARD CLOSE-UP:
+the blade screams across the frame directly above the cyan visor.
+
+Before the black mecha can recover, the white mecha surges forward and drives its spinning chainsaw weapon diagonally into the black shield.
+
+The rotating cyan teeth grind violently against the shield, throwing a dense stream of sparks.
+
+Both machines push against each other with enormous mechanical weight.
+
+
+2.4–5.0s — POINT-BLANK CHAOS
+
+Hard cut to an extremely low side angle.
+
+The black mecha suddenly releases the weapon lock and smashes forward with its shield.
+
+The white mecha is knocked sideways but remains standing.
+
+The black mecha immediately follows with a brutal downward cleaver strike.
+
+The white mecha performs a desperate lateral dodge.
+
+The gigantic cleaver misses its shoulder by only centimeters and crashes into the ground beside it.
+
+Concrete explodes upward.
+
+The camera violently shakes from the impact.
+
+The white mecha instantly counterattacks, whipping the running chainsaw horizontally across the black mecha's torso.
+
+The black mecha twists away at the last possible moment.
+
+The cyan chainsaw teeth scrape across its chest armor instead of cutting deeply, producing a violent shower of sparks.
+
+
+5.0–7.5s — REVERSAL
+
+Tight handheld close combat.
+
+The black mecha attacks again with a short brutal cleaver swing.
+
+Extreme close-up on the white mecha's cyan visor—
+
+the red blade suddenly crosses directly in front of its face.
+
+The white mecha narrowly leans away.
+
+The blade misses the visor by centimeters.
+
+The white mecha immediately steps INSIDE the black mecha's weapon reach before the heavy cleaver can recover.
+
+It slams its shoulder into the black mecha's chest.
+
+The enormous black machine staggers backward one step.
+
+Its shield moves outward as it struggles to regain balance.
+
+A clear opening appears across the center of its torso.
+
+
+7.5–10.0s — DECISIVE FINISH
+
+Hard cut to a very close low angle.
+
+The white mecha attacks immediately.
+
+It grips the chainsaw weapon with both hands and violently drives the already-spinning cyan chainsaw directly into the exposed center of the black mecha's chest armor.
+
+EXTREME CLOSE-UP:
+
+cyan chainsaw teeth bite into dark armor.
+
+Metal tears apart.
+
+Sparks, fragments and severed mechanical components erupt around the weapon.
+
+The black mecha desperately raises its cleaver—
+
+but it is too late.
+
+The white mecha forces the chainsaw deeper for one final brutal burst.
+
+The black mecha's red visor flickers and goes dark.
+
+Its raised weapon loses power and drops.
+
+The white mecha violently pulls the chainsaw free and immediately steps sideways.
+
+The enormous black mecha collapses heavily onto the ground behind it.
+
+Final low-angle shot:
+
+the damaged white STEEL REAVER remains standing with the chainsaw still spinning in both hands while the defeated black mecha lies motionless behind it.
+
+Cut at exactly 10.0 seconds.
+
+
+CAMERA / ACTION RULES
+
+Prioritize extremely close combat.
+
+Use aggressive low-angle tracking, tight side shots, armor-level close-ups and very short extreme close-ups during near-misses.
+
+The camera should frequently be close enough that the mecha partially leave the frame.
+
+The most important visual moments are:
+
+red cleaver missing the white head by centimeters →
+chainsaw grinding against shield →
+cleaver narrowly missing the white shoulder →
+chainsaw narrowly scraping black chest →
+red blade passing directly across the cyan visor →
+white mecha entering inside the weapon reach →
+final chainsaw penetration.
+
+Every dodge must visibly happen BEFORE the attacking weapon passes the target.
+
+Every counterattack must happen AFTER the missed attack creates an opening.
+
+Keep both machines extremely heavy.
+
+No acrobatics.
+No floating.
+No unrealistic spinning.
+No excessive motion blur.
+
+Fast, savage combat, but every major attack, dodge and counter must remain readable.
+
+
+SOUND DESIGN
+
+No BGM.
+No dialogue.
+No subtitles.
+
+Heavy mechanical footsteps, hydraulic strain, armor collisions, shield impact, enormous cleaver whooshes, metal impacts, continuously running chainsaw motor, chainsaw teeth grinding against armor, sparks, tearing metal and falling debris.
+
+Briefly suppress surrounding sound during the extreme close-up where the red blade passes centimeters from the white mecha's cyan visor.
+
+The final chainsaw penetration is the loudest and most violent mechanical sound of the entire sequence.

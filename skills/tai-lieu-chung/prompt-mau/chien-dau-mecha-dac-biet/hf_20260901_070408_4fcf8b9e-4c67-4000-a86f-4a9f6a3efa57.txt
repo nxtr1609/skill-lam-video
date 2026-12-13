@@ -1,0 +1,130 @@
+# 10-SECOND VIDEO PROMPT — INFESTED CITY SEARCH
+
+## Asset Bindings
+
+**<<<image_1>>> — Robot A**
+Preserve the exact white-gray humanoid mecha design, cyan visor, rifle, large shoulder/back thruster assemblies, proportions and mechanical details.
+
+**<<<image_2>>> — Robot B**
+Preserve the exact white-gray high-mobility mecha, cyan visor, long rifle, large wing-like booster assemblies, shoulder missile launcher, proportions and mechanical details.
+
+**<<<image_3>>> — Environment**
+Use the fungal-war city as the environmental reference: devastated futuristic urban center, partially collapsed towers and elevated roads, abandoned military vehicles, wet streets, rubble, smoke, fungal colonies, mycelium and mushrooms spreading across structures. The city is heavily infected but **not completely transformed into fungus**. No visible humans.
+
+**Total duration: exactly 10.0 seconds.**
+
+### 0.0–2.2s — LOW-ALTITUDE ENTRY
+
+Extreme wide aerial establishing shot.
+
+Robot A and Robot B are **already flying at high speed** through the ruined city center, staying low between damaged skyscrapers.
+
+Their rear and leg thrusters burn intensely as they weave past broken elevated highways and fungal-covered buildings.
+
+Camera rapidly tracks beside them, then falls behind into a low rear pursuit shot.
+
+Below them: abandoned vehicles, shattered concrete, flooded streets and fungal growth spreading over walls and wreckage.
+
+They are not fighting. Their rifles remain ready while their heads continuously scan the streets below.
+
+### 2.2–4.0s — COMBAT LANDING
+
+The two robots sharply decelerate.
+
+Camera dives downward with them.
+
+**Robot A lands first** with a powerful three-point impact, crushing loose rubble and blasting dust, water and fungal spores outward.
+
+**Robot B lands half a second later** several meters behind and to the side.
+
+Heavy mechanical suspension compresses through their legs.
+
+Their thrusters immediately reduce power.
+
+Camera sweeps low around their feet as dust rolls past the lens, then rises toward their torsos.
+
+### 4.0–6.7s — SEARCH FOR SURVIVORS
+
+Both robots separate slightly and begin advancing slowly through the abandoned street.
+
+Robot A covers forward with its rifle.
+
+Robot B turns toward the opposite side, weapon lowered only slightly but immediately ready to fire.
+
+Use several fast cinematic detail cuts:
+
+**close-up — Robot A's cyan visor scanning dark windows.**
+
+**close-up — Robot B's rifle muzzle passing across abandoned vehicles.**
+
+**low shot — enormous mechanical feet crushing small fungal growths and broken concrete.**
+
+**over-shoulder shot — a completely deserted avenue disappearing between fungal-infested skyscrapers.**
+
+No survivors are visible.
+
+Only wind, dripping water, distant fires and faint mechanical servo sounds.
+
+The atmosphere becomes increasingly quiet.
+
+### 6.7–7.4s — CRASH
+
+Suddenly—
+
+**A VIOLENT METALLIC CRASH erupts from inside a dark ruined structure to their right.**
+
+Something heavy collapses behind the wall.
+
+Concrete fragments fall.
+
+Loose metal crashes onto the street.
+
+Both robots instantly stop.
+
+### 7.4–8.6s — REACTION
+
+Sharp close-up on Robot A.
+
+Its cyan visor snaps toward the sound.
+
+Immediate cut to Robot B.
+
+Its head turns toward exactly the same location.
+
+**Both rifles rise simultaneously into firing position.**
+
+Mechanical arms lock.
+
+Shoulders rotate.
+
+Targeting systems activate.
+
+The change from exploration to combat readiness must feel immediate and highly trained.
+
+### 8.6–10.0s — SOMETHING IS THERE
+
+Low over-the-shoulder shot from behind both robots.
+
+Robot A and Robot B stand several meters apart, creating overlapping fields of fire toward the same dark opening inside the ruined building.
+
+Camera slowly pushes forward **between the two robots and toward the darkness.**
+
+Their cyan sensors remain fixed on the opening.
+
+Small pieces of debris continue falling inside.
+
+Then—
+
+**another quieter scraping sound comes from deep within the building.**
+
+Robot A tightens its rifle aim.
+
+Robot B shifts one foot forward and braces.
+
+Nothing emerges.
+
+Hold the tension on the black opening.
+
+**CUT TO BLACK — EXACTLY 10.0 SECONDS.**
+
+**Camera direction:** The opening flight should use fast pursuit and lateral tracking to emphasize speed and scale. The landing uses strong impact shake followed by a rapid stabilization. From 4.0 seconds onward, progressively slow the camera and reduce cutting frequency. At 6.7 seconds, use the sudden crash as the hard tonal transition. The final 2.6 seconds should rely on tight visor/weapon reaction shots followed by a slow threatening push toward the dark structure. Do not reveal what caused the sound.

@@ -1,0 +1,172 @@
+# 10-SECOND CHAINSAW MECHA — INSECT SWARM SLAUGHTER
+
+## Asset Bindings
+
+**<<<image_1>>> — Chainsaw Mecha**
+Heavy white combat mecha. Strictly preserve its bulky proportions, dirty off-white armor, cyan visor, exposed mechanical joints and **large two-handed industrial chainsaw weapon**. The chainsaw is the primary visual focus throughout the sequence.
+
+**<<<image_2>>> — Giant Flying Insect**
+Use this exact creature design for the attackers: enormous blue-violet armored insect, multiple legs, claws, segmented body, violet compound eyes and huge translucent blue-violet wings.
+
+**<<<image_3>>> — ENVIRONMENT REFERENCE ONLY**
+Use **only** its fungal-world visual language: gigantic mushroom forest, fungal structures, dense spores, ruined settlement, smoke, fires and oppressive alien atmosphere. **Do NOT reproduce Image 3 itself, its exact composition, people, soldiers, buildings or foreground arrangement in the generated video.** Build a new battlefield inspired only by its environmental design.
+
+**Total duration: exactly 10.0 seconds.**
+
+### 0.0–1.4s — CHAINSAW IGNITION
+
+Low-angle close tracking shot.
+
+<<<image_1>>> stands alone among ruined structures beneath enormous mushroom trunks as several giant insects rapidly descend toward it.
+
+**Extreme close-up on the chainsaw.**
+
+The mecha violently pulls the weapon into combat position.
+
+**The chainsaw motor starts.**
+
+The entire chain jerks once—
+
+then rapidly accelerates around the guide bar until **every individual metal cutting tooth becomes a continuous high-speed blur.**
+
+The weapon violently vibrates in the mecha's hands.
+
+Mechanical whine rises into a deafening industrial roar.
+
+The chainsaw **must remain visibly running from this moment onward.**
+
+### 1.4–3.0s — FIRST FLYING KILL
+
+A giant insect dives directly at the mecha with claws extended.
+
+<<<image_1>>> suddenly **explodes forward into a full-power sprint.**
+
+Heavy feet smash through fungal growth.
+
+Camera races beside the spinning chain.
+
+At the final instant the mecha plants one foot, twists its entire torso and delivers a **massive rising chainsaw slash directly through the diving creature.**
+
+**Do not show a clean sword-like cut.**
+
+The moving teeth physically **bite, catch, grind and tear through the alien carapace** while the chainsaw violently bucks from resistance.
+
+Fragments of dark chitin burst outward.
+
+A small spray of **thick luminous purple alien slime** splashes across the chainsaw housing, forearms and chest armor.
+
+The destroyed insect tumbles behind the mecha.
+
+### 3.0–4.8s — KEEP MOVING, KEEP CUTTING
+
+No pause.
+
+Another insect attacks immediately from the side.
+
+Whip-pan.
+
+<<<image_1>>> ducks beneath its claws, pivots underneath the flying creature and drives the **still-screaming chainsaw upward into its underside.**
+
+Extreme close-up:
+
+**CHAIN TEETH RACING → CONTACT → TEETH DIGGING INTO CHITIN → PURPLE SLIME SPLASHING ACROSS THE MOVING CHAIN.**
+
+The mecha keeps pushing forward.
+
+The running chain tears completely through.
+
+The creature is thrown sideways into ruined fungal structures.
+
+### 4.8–6.5s — SWARM RUSH
+
+Three more insects dive almost simultaneously.
+
+The mecha charges directly into them instead of retreating.
+
+First attacker—
+
+**horizontal chainsaw sweep.**
+
+Impact violently redirects its body away.
+
+Second attacker comes from above—
+
+<<<image_1>>> drops low and lets the claws pass centimeters over its helmet.
+
+**Brief close-up slow motion:** enormous alien claws scrape across the top edge of the white shoulder armor while the cyan visor tracks the creature.
+
+Speed immediately snaps back to full.
+
+The mecha rotates upward and **rams the running chainsaw into the insect's torso.**
+
+The spinning teeth violently drag the creature sideways before throwing it away.
+
+### 6.5–8.3s — CHAINSAW RAMPAGE
+
+Aggressive handheld tracking directly beside <<<image_1>>>.
+
+The mecha is now sprinting through the swarm.
+
+**The chainsaw never stops spinning.**
+
+One insect lunges—
+
+the mecha shoulder-checks it aside.
+
+Another dives—
+
+the chainsaw tears across its armored abdomen.
+
+Another attacks from behind—
+
+<<<image_1>>> spins through a full-body rotational strike and catches it in midair.
+
+Each impact sends chitin fragments, sparks and **small amounts of viscous purple alien fluid** across the battlefield.
+
+Purple slime now lightly streaks the mecha's white chest, forearms and shoulders.
+
+More importantly, **purple residue is visibly coating portions of the chainsaw housing and moving chain**, being violently flung from the spinning teeth as droplets.
+
+### 8.3–10.0s — FINAL CLOSE-UP
+
+One final insect dives directly toward the camera.
+
+<<<image_1>>> charges straight toward it.
+
+Extreme close-up on the mecha's cyan visor.
+
+Cut immediately to an **ultra-close side view of the running chainsaw teeth.**
+
+The chain screams at maximum speed.
+
+The insect enters frame.
+
+**Brief dramatic slow motion at the instant of contact:**
+
+individual teeth slam into the blue-violet exoskeleton—
+
+the shell fractures—
+
+thick purple slime bursts across the blade—
+
+then the action violently accelerates back to full speed.
+
+<<<image_1>>> drives completely through the attack and emerges from the other side.
+
+Camera swings behind the mecha.
+
+It continues running forward with the **chainsaw still roaring at full speed**, purple alien slime lightly splattered across its armor and dripping from the weapon while more flying insects descend through the giant fungal forest ahead.
+
+**CUT EXACTLY AT 10.0 SECONDS.**
+
+### Motion / Weapon Priority
+
+The chainsaw is **not a sword and must never behave like a static blade.** Its motor remains active after ignition; the chain continuously races around the guide bar, visibly vibrating and throwing debris/slime from the teeth.
+
+Every chainsaw hit must communicate:
+
+**high-speed teeth → physical contact → resistance → violent vibration → grinding/tearing → chitin fragments → purple slime → follow-through.**
+
+Prioritize close-ups of the moving chain, cutting teeth, mechanical drive system and impacts. Avoid excessive wide shots. Keep <<<image_1>>> aggressive and constantly advancing rather than standing still waiting for attackers.
+
+**No human blood, no gore, no dialogue, no subtitles, no BGM.** Alien fluid is thick violet/purple slime only. Sound is dominated by the chainsaw motor, accelerating chain, metal vibration, tearing alien shell, heavy footsteps, wingbeats, impacts and distant battlefield ambience.

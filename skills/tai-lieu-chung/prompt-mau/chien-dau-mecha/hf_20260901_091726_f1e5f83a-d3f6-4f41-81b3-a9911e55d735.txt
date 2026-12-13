@@ -1,0 +1,172 @@
+# 10-SECOND VIDEO PROMPT — INFECTED AMBUSH AND RETREAT
+
+## Asset Bindings
+
+**<<<image_1>>> — Light Mecha**
+Strictly preserve the exact light white-gray humanoid mecha, cyan visor, rifle, slim high-mobility proportions, leg thrusters and large rear booster assemblies.
+
+**<<<image_2>>> — Heavy Mecha**
+Strictly preserve the exact heavier white-gray combat mecha, cyan visor, heavy rifle, missile launcher, large backpack/wing thrusters and mechanical proportions.
+
+**<<<image_3>>> — Infected Mecha**
+Strictly preserve the infected humanoid robot: damaged armor, exposed machinery, fungal cords, fleshy tendrils, web-like biomass and parasitic growth.
+
+**<<<image_4>>> — Environment**
+Same fungal-infested ruined underground city environment: cracked concrete, dark tunnels, standing water, broken infrastructure, fungal roots, spores, mycelium and abandoned debris.
+
+**<<<image_5>>> — Opening State**
+Continue directly from the previous moment: the infected mecha is already lunging toward the two friendly robots at close range.
+
+**Total duration: exactly 10.0 seconds.**
+
+## 0.0–2.2s — INFECTED MECHA LEAPS ON
+
+Start immediately in violent motion.
+
+The infected mecha launches itself forward and **crashes onto the Light Mecha**, wrapping both arms around its upper torso and shoulder from extremely close range.
+
+Fungal tendrils whip violently around both machines.
+
+The impact drives the Light Mecha backward several steps through shallow water and debris.
+
+The infected robot attempts to drag it down—
+
+but the Light Mecha immediately lowers its center of gravity, hooks the attacker’s arm and hip, and rotates explosively.
+
+## 2.2–4.0s — OVER-THE-SHOULDER JUDO THROW
+
+Close low-angle handheld shot.
+
+The Light Mecha executes a brutal **over-the-shoulder judo throw**.
+
+It steps under the infected robot’s mass, loads the entire body across its shoulder and hip—
+
+then violently rotates forward.
+
+The infected mecha is lifted completely off the ground.
+
+Its legs swing upward.
+
+Its body flips over the Light Mecha’s shoulder—
+
+**and slams flat onto its back with enormous force.**
+
+**CRASH!**
+
+The concrete floor fractures.
+
+Water, fungal debris and broken armor explode outward.
+
+The infected mecha rebounds once from the impact and tries to move again.
+
+## 4.0–5.6s — POINT-BLANK FINISH
+
+The Heavy Mecha is already sprinting in.
+
+No pause.
+
+It closes the final meters, plants one heavy foot beside the downed infected robot and **drives the rifle muzzle directly into the infected machine’s upper torso/chest cavity.**
+
+The infected robot reaches upward—
+
+too late.
+
+**BOOM! BOOM! BOOM!**
+
+Several point-blank shots erupt directly into the chest.
+
+Armor bursts open.
+
+Internal machinery, sparks, fungal tissue and parasitic strands are violently destroyed.
+
+The infected mecha jerks under the impacts—
+
+then goes completely limp.
+
+Its limbs fall loose.
+
+Sensors extinguish.
+
+## 5.6–6.8s — SOMETHING ELSE IS COMING
+
+For half a second, both friendly robots remain aimed at the motionless body.
+
+Then—
+
+the entire tunnel fills with sound.
+
+**Hundreds of insect screeches.**
+
+Scratching.
+
+Clicking mandibles.
+
+Claws scraping concrete.
+
+Rapid crawling noises from the walls, ceiling, side passages and deeper darkness.
+
+The sound is everywhere.
+
+Both robots instantly turn their heads in opposite directions.
+
+Searchlights sweep across the tunnel—
+
+briefly revealing **moving shadows and countless small shapes disappearing behind fungal growth and broken structures.**
+
+They do not wait to identify them.
+
+## 6.8–8.0s — IMMEDIATE WITHDRAWAL
+
+The Light Mecha snaps around first.
+
+The Heavy Mecha turns at the same time, firing one short covering burst into the darkness behind them.
+
+Both robots pivot completely away from the dead infected unit.
+
+Their rear booster assemblies unfold.
+
+Thruster ports ignite—
+
+first a sharp blue-white flare—
+
+then full power.
+
+## 8.0–10.0s — BOOSTER ESCAPE INTO THE TUNNEL
+
+**THRUSTERS DETONATE.**
+
+Both mecha launch forward at extreme speed.
+
+They skim only slightly above the ground, feet barely touching the flooded tunnel floor.
+
+Water explodes outward behind them in long twin trails.
+
+The Light Mecha enters a nearby side tunnel first.
+
+The Heavy Mecha follows immediately, rifle still pointing backward for one final covering angle.
+
+Camera races behind them in a violent low pursuit shot.
+
+As they disappear deeper into the tunnel, the space behind them begins filling with **hundreds of rapidly approaching insect sounds and moving silhouettes.**
+
+Final shot:
+
+both robots accelerate farther into the darkness, booster flames shrinking ahead—
+
+while the scraping and screeching swarm rushes into the tunnel behind them.
+
+**HARD CUT — EXACTLY 10.0 SECONDS.**
+
+## Combat / Camera Direction
+
+Keep the entire sequence extremely fast and physical:
+
+**infected leap → immediate grapple → over-the-shoulder throw → back-first impact → Heavy Mecha rushes in → point-blank execution → swarm sound reveal → instant retreat.**
+
+The judo throw must read clearly as a real **shoulder/hip-assisted over-the-shoulder throw**, not simply a shove or generic flip. Show the infected robot’s full body being loaded across the Light Mecha’s shoulder and rotating over it before the back hits the ground.
+
+Use aggressive cinematic camera work: armor-level grapple camera, low-angle throw shot, impact shake on the ground slam, tight weapon push-in for the point-blank shots, sudden quieter horror beat for the insect sounds, then immediate high-speed rear pursuit during the booster escape.
+
+**No BGM. No dialogue. No subtitles.**
+
+Emphasize: heavy metal impacts, servos under load, body slam, point-blank rifle blasts, armor rupture, fungal tearing, hundreds of insect screeches, scratching from all directions, thruster ignition and the roar of both robots accelerating into the tunnel.
